@@ -1,0 +1,82 @@
+# ro.txt - Romanian (starter set). Diacritics are written three ways in feeds
+# (ș / ş / s), so the common words appear in each form.
+fotbal = футбол
+hochei = хоккей
+baschet = баскетбол
+handbal = гандбол
+volei = волейбол
+tenis = теннис
+atletism = лёгкая атлетика
+înot = плавание
+ciclism = велоспорт
+știri = новости
+ştiri = новости
+stiri = новости
+știrile = новости
+ştirile = новости
+stirile = новости
+știri sportive = спортивные новости
+ştiri sportive = спортивные новости
+sport = спорт
+vremea = погода
+în direct = прямой эфир
+direct = прямой эфир
+reluare = повтор
+rezumat = обзор
+rezumatul meciului = обзор матча
+meci = матч
+semifinală = полуфинал
+sfert de finală = четвертьфинал
+finala = финал
+finală = финал
+sezonul = сезон
+episod = серия
+documentar = документальный фильм
+film = фильм
+serial = сериал
+liga campionilor = Лига чемпионов
+campionatul mondial = чемпионат мира
+cupa mondială = Кубок мира
+turneul campionilor = Турнир чемпионов
+muzică = музыка
+muzica = музыка
+
+# --- 2026-12-06 pack2
+!sub zero grade = НИЖЕ НУЛЯ
+!viata sub zero grade = ЖИЗНЬ НИЖЕ НУЛЯ
+!open season = СЕЗОН ОХОТЫ
+scotia premiership = Шотландская Премьер-лига
+
+# --- 2026-12-07 pack
+buburuza și motan noir = Леди Баг и Супер-Кот
+!o lume dispărută = Утраченный мир
+
+# --- 2026-12-20 pack
+prietenii tăi = Твои друзья
+kidz românia crăciun = Kidz Румыния: Рождество
+stil nou = Новый стиль
+psihologul meu = Мой психолог
+vocea româniei = Голос Румынии
+vânătoarea de comori = Охота за сокровищами
+jurnalul dimineții = Утренний журнал
+pământ și oameni = Земля и люди
+bucătăria mult visată = Желанная кухня
+dragoste și ură = Любовь и ненависть
+spitalul santa rosa = Больница Санта-Роса
+haideți tineri titani = Вперёд, юные титаны
+obiectiv = Объектив
+să-nceapă aventura misiuni secundare = Да начнётся приключение: побочные миссии
+magica lume a mirodeniilor = Волшебный мир специй
+minunata și năstrușnica lume a lui gumball = Удивительный мир Гамбола
+clubul micilor castane = Клуб маленьких каштанов
+păienjenelul marvel și prietenii lui uimitori = Человек-паук Marvel и его удивительные друзья
+războiul din indochina istoria nespusă = Индокитайская война: нерассказанная история
+asfalt de moldova revenirea acasă = Асфальт Молдовы: возвращение домой
+cum sa combatem semnele imbatranirii = Как бороться с признаками старения
+la noi în sat = У нас в селе
+
+# --- 2026-12-30 pack
+slalom uriaș feminin = Гигантский слалом, женщины
+retrospectivă = Ретроспектива
+telejurnal = Новости
+rezumat = Обзор

@@ -1,0 +1,33 @@
+# Lithuanian (created deploy run 19, 2026-11-15)
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+!bitė maja: medaus žaidynės = Пчёлка Майя: Медовые игры
+
+# --- 2026-12-06 pack2
+dailusis čiuožimas = фигурное катание
+vyrai = мужчины
+laisvoji programa = произвольная программа
+tokijas = Токио
+
+# --- 2026-12-20 pack
+labas vakaras = Добрый вечер
+eurolygos rungtynės = матч Евролиги
+prancūzijos futbolo taurė = Кубок Франции по футболу
+portugalijos primeira futbolo lyga = футбольная Примейра Португалии
+prancūzijos lnb krepšinio lyga = баскетбольная лига Франции LNB
+lkl čempionatas = чемпионат LKL
+fiba čempionų lyga = Лига чемпионов ФИБА
+pasaulio komandinė galiūnų taurė = Командный Кубок мира по силачам
+pauliaus samoškos nuotykiai = Приключения Паулюса Самошкаса
+7 pasaulio stebuklai = 7 чудес света
+kas ir kodėl = Что и почему
+egzotiniai keliai = Экзотические дороги
+lietuvos respublikos himnas = Гимн Литовской Республики
+delfi diena svarbiausių įvykių apžvalga = Delfi Diena: обзор главных событий
+įstatymas ir tvarka = Закон и порядок
+organizuotas nusikalstamumas = организованная преступность
+kalėdos vašingtone = Рождество в Вашингтоне
+bobslėjaus ir skeletono pasaulio taurė = Кубок мира по бобслею и скелетону
+1-as nusileidimas = 1-й спуск

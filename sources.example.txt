@@ -1,0 +1,96 @@
+# EPG sources: one URL per line, '#' starts a comment.
+# Copy to sources.txt and edit. Files are downloaded to ./epg_sources/.
+# Lines with <PLACEHOLDER> are examples of sources that need your personal token/address.
+
+# --- epgshare01 (public, country packs; remove the ones you do not need)
+https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_RS1.txt
+https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz
+
+# --- iptv-epg.org (country files)
+https://iptv-epg.org/files/epg-gb.xml
+https://iptv-epg.org/files/epg-pl.xml
+https://iptv-epg.org/files/epg-ge.xml
+https://iptv-epg.org/files/epg-fr.xml
+https://iptv-epg.org/files/epg-ca.xml
+https://iptv-epg.org/files/epg-al.xml
+https://iptv-epg.org/files/epg-ba.xml
+https://iptv-epg.org/files/epg-mk.xml
+https://iptv-epg.org/files/epg-nz.xml
+https://iptv-epg.org/files/epg-rs.xml
+https://iptv-epg.org/files/epg-si.xml
+https://iptv-epg.org/files/epg-sg.xml
+https://iptv-epg.org/files/epg-es.xml
+https://iptv-epg.org/files/epg-cz.xml
+
+# --- personal / token sources (replace the placeholders with your own)
+# https://iptv-epg.org/files/epg-<YOUR_TOKEN>.xml
+# https://www.open-epg.com/generate/<YOUR_TOKEN>.xml
+# https://epgx.net/x/<YOUR_TOKEN>/epg.xml.gz
+# http://<YOUR_PPV_SERVER>:8088/<YOUR_TOKEN>/tb_epg.xml.gz
+
+# --- epg.one (numeric channel ids; matched by exact tvg-id)
+http://epg.one/epg2.xml.gz

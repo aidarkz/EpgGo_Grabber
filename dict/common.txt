@@ -1,0 +1,443 @@
+# common.txt - words that look the same in many languages (used for every language).
+epl = АПЛ
+!live = прямой эфир
+!film = фильм
+!sport = спорт
+tennis = теннис
+!serie = сериал
+golf = гольф
+rugby = регби
+tenis = теннис
+!finale = финал
+
+liga = лига
+
+stirile = новости
+ştirile = новости
+știrile = новости
+stiri = новости
+ştiri = новости
+știri = новости
+ştiri externe = Зарубежные новости
+rezumat = обзор
+rezumat meci = обзор матча
+rezumat etapa = обзор тура
+rezumate = обзоры
+rezumate etapa = обзор тура
+etapa = тур
+publicitate = Реклама
+gimnastica de dimineata = Утренняя гимнастика
+
+atkārtojums = повтор
+ziņas = новости
+dienas ziņas = Новости дня
+sērija = серия
+līga = лига
+futbols = футбол
+basketbols = баскетбол
+bejzbol = бейсбол
+filma = фильм
+svarīgais 3 minūtēs = Главное за 3 минуты
+žinios = новости
+
+fotbal = футбол
+futbal = футбол
+alpské lyžování = горные лыжи
+mistrovství = чемпионат
+
+sändningsuppehåll = перерыв в вещании
+magazin = обзор
+
+show = шоу
+event = событие
+basket = баскетбол
+superliga = Суперлига
+super cup = Суперкубок
+supercup = Суперкубок
+scotia = Шотландия
+eirolīga = Евролига
+eirokauss = Еврокубок
+
+fudbal = футбол
+nogomet = футбол
+košarka = баскетбол
+kosarka = баскетбол
+hokej = хоккей
+rukomet = гандбол
+odbojka = волейбол
+boks = бокс
+sažetak = обзор
+pregled = обзор
+uživo = прямой эфир
+mecz = матч
+
+sport = спорт
+magazine = обзор
+finala = финал
+meci = матч
+meciul = матч
+gol = гол
+goluri = голы
+basket liga = Баскет-лига
+mistrovství světa = чемпионат мира
+krepšinis = баскетбол
+lyga = лига
+kordus = повтор
+tiešraidē = прямой эфир
+podkāsts = подкаст
+žurnāls = журнал
+és = и
+najava = анонс
+utakmice = матчи
+fotbal show = Футбольное шоу
+rezumate superliga = Обзоры Суперлиги
+rezumate serie a = Обзоры Серии А
+rezumate bundesliga = Обзоры Бундеслиги
+rezumate la liga = Обзоры Ла Лиги
+
+euroleague = Евролига
+eurocup = Еврокубок
+program sportiv = спортивная программа
+sportiv = спортивный
+planeta = планета
+liga iberdrola de rugby = Лига Iberdrola по регби
+četvrfinala = четвертьфинал
+najava programa = Анонс программ
+ž = жен.
+
+direct = прямой эфир
+moto sport = Мотоспорт
+miffy = Миффи
+echipa = команда
+peru = Перу
+!poftiti la stiri = Новости
+
+grand prix = Гран-при
+cup = кубок
+usa = США
+jiu-jitsu = джиу-джитсу
+rio de janeiro = Рио-де-Жанейро
+brasil = Бразилия
+copa do brasil = Кубок Бразилии
+seria animată = Мультсериал
+cele mai importante = самые важные
+informații = новости
+lumea sportului = мира спорта
+últimas noticias = Последние новости
+ispanya la liga = Испанская Ла Лига
+ispanya = Испания
+din = из
+din lumea sportului = из мира спорта
+
+futbol = футбол
+futebol = футбол
+peppa pig = Свинка Пеппа
+# Latvian / Lithuanian
+īsumā = кратко
+kultūras = культурные
+studija = студия
+itālijas līga = Итальянская лига
+vācijas līga = Немецкая лига
+sandėlių karai = Охотники за складами
+regionų krepšinio lyga = Региональная баскетбольная лига
+vides fakti = Экологические факты
+# Hungarian
+műkorcsolya = фигурное катание
+jégtánc = танцы на льду
+rövidprogram = короткая программа
+női = женский
+férfi = мужской
+kosárlabda = баскетбол
+kézilabda = гандбол
+röplabda = волейбол
+vízilabda = водное поло
+kína = Китай
+női rövidprogram = короткая программа (женщины)
+
+phineas e ferb = Финес и Ферб
+labdarúgás = Футбол
+super = супер
+
+sverige = Швеция
+greta gris = Свинка Пеппа
+svampebob firkant = Губка Боб Квадратные Штаны
+svampbob fyrkant = Губка Боб Квадратные Штаны
+familjen = семья
+kökets middagstips = Советы кухни
+det bedste fra dagen = Лучшее за день
+fiskedestination = рыболовные места
+fotboll = футбол
+dok. filma = док. фильм
+latvijas = Латвии
+igaunijas = Эстонии
+preses klubs = Пресс-клуб
+ar = с
+čtvrtfinále = четвертьфинал
+hokej na ledu = Хоккей
+hokej pod vodom = Подводный хоккей
+sportovní noviny = Спортивные новости
+sportovní = спортивные
+noviny = новости
+hitem = хитом
+thunderman = Тандерболт
+thundermans = Тандерболты
+turneul = турнир
+campioanelor = чемпионок
+avanpremiera = премьера
+pisicuțe = котята
+grizzy şi lemingii = Гризли и лемминги
+lista neagră = Чёрный список
+
+# --- run9 surgical supplement (finalizes the 2026-11-12 iteration)
+pertrauka = Перерыв
+orai = Погода
+pericol public = Опасность для общества
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+overtime = овертайм
+stadium = стадион
+knockout = нокаут
+time-lapse = таймлапс
+nation = нация
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+jurnalul de noapte = Ночной журнал
+românia = Румыния
+polonia = Польша
+sub acoperire = под прикрытием
+exploratori pe insulă = исследователи на острове
+le journal de la rts = Новости RTS
+le journal de la rtbf = Новости RTBF
+programmes de nuit = Ночные программы
+qualifications de la can = Отборочный турнир КАН
+tennis de table = Настольный теннис
+marie-line et son juge = Мари-Лин и её судья
+partie de campagne = Загородная прогулка
+grande jornal da tarde = Большой дневной выпуск
+intermezzo = Интермеццо
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+crocodile hunter family = Охотники за крокодилами
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+lugn i stormen = Затишье перед бурей
+poljska = Польша
+švedska = Швеция
+arena rukomet specijal = Гандбол: Спецвыпуск
+guldjägarna i australien = Охотники за золотом в Австралии
+spongebob pantaloni pătrați = Губка Боб Квадратные Штаны
+purcelușa peppa = Свинка Пеппа
+cupa mondială = Кубок мира
+schi alpin = Горные лыжи
+hokeja līga = Хоккейная лига
+tenisas = Теннис
+finalas = Финал
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+pettson i findus = Петсон и Финдус
+gränsbevakarna sverige = Пограничники Швеции
+lietuva = Литва
+nyderlandai = Нидерланды
+juokingiausi amerikos namų vaizdeliai = Самые смешные домашние видео
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+!bitė maja: medaus žaidynės = Пчёлка Майя: Медовые игры
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+!pix & leo = Пикс и Лео
+
+# --- run23 supplement (deploy run 20, 2026-11-15)
+hell or high water = Любой ценой
+japan's wild side = Дикая сторона Японии
+!the boy = Бэби
+des petits commerçants nous arnaquent = Мелкие торговцы нас обманывают
+
+# --- run23 supplement (deploy run 20, 2026-11-15)
+japan’s wild side = Дикая сторона Японии
+
+# --- batch 1 (2026-11-14): national teams and tournament cities seen in sports titles.
+# Only unambiguous place names; no clubs, no person names.
+turin = Турин
+turynie = Турине
+shenzhen = Шэньчжэнь
+wuhan = Ухань
+sheffield = Шеффилд
+eindhoven = Эйндховен
+bratislava = Братислава
+jerusalem = Иерусалим
+almaty = Алматы
+wien = Вена
+cincinnati = Цинциннати
+wrocław = Вроцлав
+spania = Испания
+inglaterra = Англия
+dinamarca = Дания
+dania = Дания
+portugalia = Португалия
+hrvatska = Хорватия
+češka = Чехия
+andorra = Андорра
+uruguay = Уругвай
+italien = Италия
+türkiye = Турция
+croácia = Хорватия
+macedonia północna = Северная Македония
+
+# --- batch 2 (2026-11-14): national teams seen in Nations League / AFCON titles, confederation name
+espanha = Испания
+alemanha = Германия
+países baixos = Нидерланды
+ghana = Гана
+somalia = Сомали
+concacaf = КОНКАКАФ
+
+# --- 2026-11-16
+cabo verde = Кабо-Верде
+libéria = Либерия
+
+# --- 2026-11-18: World Cup venues
+lillehammer = Лиллехаммер
+gurgl = Гургль
+
+# --- 2026-11-25: Polish titles that the feed tags as French ("5. Kolejka Ligi Mistrzów Uefa", lang="fr")
+kolejka ligi mistrzów uefa = тур Лиги чемпионов УЕФА
+ligi mistrzów uefa = Лиги чемпионов УЕФА
+ligi mistrzów = Лиги чемпионов
+kolejka = тур
+
+# --- 2026-12-06 batch
+beaver creek = Бивер-Крик
+killington = Киллингтон
+trondheim = Тронхейм
+hochfilzen = Хохфильцен
+ruka = Рука
+wisla = Висла
+abu zabi = Абу-Даби
+abu dabi = Абу-Даби
+!proqram yoxdur = Программы нет
+!reklam bloku = Рекламный блок
+
+# --- 2026-12-07 pack
+!tv programma nav pieejama = Телепрограмма недоступна
+!programmas pārtraukums = Перерыв в программе
+bobslejs = бобслей
+skeletons = скелетон
+pasaules kauss = Кубок мира
+vīriešiem = мужчины
+sievietēm = женщины
+četrinieki = четвёрки
+brauciens = заезд
+altenbergā = Альтенберге
+insbrukā = Инсбруке
+prochain live = Следующий прямой эфир
+garfield és barátai = Гарфилд и его друзья
+alvinnn!!! és a mókusok = Элвин и бурундуки
+
+# --- 2026-12-20 pack
+saint moritz = Санкт-Мориц
+engelberg = Энгельберг
+ramsau = Рамзау
+val gardena = Валь-Гардена
+cortina d'ampezzo = Кортина-д'Ампеццо
+cortina d’ampezzo = Кортина-д'Ампеццо
+cortina dampezzo = Кортина-д'Ампеццо
+alta badia = Альта-Бадия
+alta badía = Альта-Бадия
+taliansko = Италия
+yanqing = Яньцин
+innsbruck = Инсбрук
+davos = Давос
+courchevel = Куршевель
+le grand bornand = Ле-Гран-Борнан
+madonna di campiglio = Мадонна-ди-Кампильо
+titisee neustadt = Титизее-Нойштадт
+obereggen = Оберегген
+val d'isere = Валь-д'Изер
+glasgow = Глазго
+antwerpen = Антверпен
+gliwice = Гливице
+costa rica = Коста-Рика
+svetový pohár = Кубок мира
+super g = супер-G
+ženy = женщины
+muži = мужчины
+zjazd = скоростной спуск
+skoky na lyžiach = прыжки с трамплина
+skoky na lyžích = прыжки с трамплина
+přestávka ve vysílání = перерыв в вещании
+sportovní infoservis = Спортивный инфосервис
+lední hokej = хоккей
+magazín nba action = журнал NBA Action
+magazín ligy mistrů uefa = журнал Лиги чемпионов УЕФА
+semifinále = полуфинал
+finále = финал
+závod = гонка
+slovenský pohár = Кубок Словакии
+volejbal = волейбол
+jégkorong = хоккей
+emléktorna = мемориальный турнир
+mérkőzés = матч
+kézilabda = гандбол
+európa-bajnokság női = чемпионат Европы, женщины
+középdöntő = главный раунд
+ciklokrossz = велокросс
+világkupa = Кубок мира
+férfiak = мужчины
+sporthíradó = Спортивные новости
+fifa világbajnokság = чемпионат мира FIFA
+hollandia = Нидерланды
+japán = Япония
+magyarország = Венгрия
+ukrajna = Украина
+sárközy tamás = Тамаш Шарке
+viņas melo labāk = Они лгут лучше
+uz līnijas = На линии
+pasaki to skaļi = Скажи это вслух
+kad viņas satiekas = Когда они встречаются
+laika ziņas = Прогноз погоды
+latvijas stāsti = Истории Латвии
+līdakas un leģendas = Щуки и легенды
+džima dēļ = Ради Джима
+baltais delfīns zūms = Белый дельфин Зумс
+misters bīns = Мистер Бин
+eņģeļi pār latviju = Ангелы над Латвией
+ģimeņu duelis = Семейная дуэль
+slavenības = знаменитости
+bez filtra = без фильтра
+aktuaalne kaamera = Актуальная камера
+uudised = новости
+en plats i solen = Место под солнцем
+drömmen om medalj = Мечта о медали
+mitt liv som skidskytt = Моя жизнь биатлониста
+sommaren med släkten = Лето с родственниками
+fångat på polisens kamera = Пойманы на камеру полиции
+tim rex i rymden = Тим Рекс в космосе
+bygglov = Разрешение на строительство
+den otroliga dr pol = Невероятный доктор Пол
+polisens biljakter = Полицейские погони
+cykel vm köpenhamn = Чемпионат мира по велоспорту, Копенгаген
+familier som vores = Семьи, как наша
+det kalla spelet = Холодная игра
+hem till skidsverige = Домой, в лыжную Швецию
+inför v75 = Перед V75
+vägen till v75 = Путь к V75
+valioliiga = Премьер-лига
+hər zaman musiqi = Музыка в любое время
+azərbaycan kinosu = Азербайджанское кино
+aclıq oyunları = Голодные игры
+təkrar = повтор
+senedli film = Документальный фильм
+maşa və ayı = Маша и Медведь
+
+# --- 2026-12-30 pack
+gosau = Гозау
+bormio = Бормио
+oberstdorf = Оберстдорф
+oberstdorfie = Оберстдорфе
+garmisch-partenkirchen = Гармиш-Партенкирхен
+garmisch - partenkirchen = Гармиш-Партенкирхен
+les rousses = Лез-Русс
+courchevel = Куршевель
+nendaz = Нендаз

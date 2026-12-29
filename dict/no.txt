@@ -1,0 +1,28 @@
+# no.txt - Norwegian / Danish / Swedish (starter set)
+fotball = футбол
+fotboll = футбол
+ishockey = хоккей
+håndball = гандбол
+handboll = гандбол
+volleyball = волейбол
+oppsummering = обзор
+sammendrag = обзор
+høydepunkter = обзор
+höjdpunkter = обзор
+direkte = прямой эфир
+idrett = спорт
+idrott = спорт
+turnering = турнир
+turneringsoppsummering = обзор турнира
+
+direkt = прямой эфир
+sammanfattning = обзор
+højdepunkter = обзор
+sendepause = перерыв в вещании
+
+# --- 2026-12-06 batch
+håndball em = чемпионат Европы по гандболу
+kvinner = женщины
+
+# --- 2026-12-20 pack
+elkjøp ligaen = лига Elkjøp

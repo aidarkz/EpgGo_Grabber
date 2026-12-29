@@ -1,0 +1,88 @@
+# pt.txt - Portuguese (starter set)
+futebol = футбол
+basquetebol = баскетбол
+basquete = баскетбол
+ténis = теннис
+tênis = теннис
+voleibol = волейбол
+andebol = гандбол
+ciclismo = велоспорт
+!desporto = спорт
+!esporte = спорт
+jogo = матч
+resumo = обзор
+!notícias = новости
+!previsão do tempo = прогноз погоды
+!filme = фильм
+!série = сериал
+!temporada = сезон
+!episódio = серия
+!documentário = документальный фильм
+!desenhos animados = мультфильмы
+ao vivo = прямой эфир
+
+informação não disponibilizada pelo canal = Информация не предоставлена каналом
+informação = информация
+liga portugal = Лига Португалии
+futebol feminino = женский футбол
+
+jornal = новости
+grande jornal = Главные новости
+noite informativa = Ночной выпуск новостей
+
+direto = прямой эфир
+partida = матч
+copa = кубок
+jornal da noite = Вечерние новости
+
+melhores momentos = лучшие моменты
+surfe = сёрфинг
+
+brasil = Бразилия
+copa do brasil = Кубок Бразилии
+últimas notícias = Последние новости
+
+cidade = город
+superequipa = суперкоманда
+desportos = спорт
+edição da manhã = Утренний выпуск
+escola = школа
+campeonato brasileiro = Чемпионат Бразилии
+
+sem transmissão = Нет трансляции
+transmissão = трансляция
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+fora do baralho = Вне колоды
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+fora de horas = Вне эфира
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+meia-final = Полуфинал
+entrevista = Интервью
+resumo da jornada = Обзор тура
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+show da rodada da premier league = Обзор тура Премьер-лиги
+
+# --- run15 supplement (deploy run 14, 2026-11-15)
+show da rodada do italiano = Обзор тура Серии А
+
+# --- 2026-11-16
+taça nações africanas = Кубок африканских наций
+taça das nações africanas = Кубок африканских наций
+qualificação = квалификация
+
+# --- 2026-12-20 pack
+natal sempre encantado cinema = Всегда волшебное Рождество: кино
+noite desportiva = Спортивная ночь
+universo porto entrevista = Вселенная Порту: интервью
+!fora de emissão = Вне эфира
+diário da manhã = Утренний дневник
+casados à primeira vista diários = Женаты с первого взгляда: дневники
+antevisão = превью
+segunda liga = Сегунда-лига
+
+# --- 2026-12-30 pack
+!sem emissão = Нет эфира

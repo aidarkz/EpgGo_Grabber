@@ -1,0 +1,18 @@
+# name_aliases.txt  (put next to playlist.m3u8; read by epg_match)
+# '#' starts a comment. Two kinds of lines:
+#
+# 1) Name alias:   from = to
+#    Applied to playlist AND source names (case, "+", HD/FHD, country codes are
+#    normalized first, so write the short form).
+#    Example: playlist says "S Spor+ 1", the source says "S Sport Plus 1"
+# s spor+ = s sport plus
+#
+# 2) Manual binding:   key => epg_id[, epg_id ...]
+#    key    = the channel's tvg-id from the playlist (or its tvg-name if it has no tvg-id)
+#    epg_id = the channel id as written in the EPG sources. It is looked up in EVERY
+#             source (epg.one uses numeric ids); the source with the most upcoming
+#             programmes wins. If it has no programmes the channel falls back to
+#             automatic matching. Warnings are printed if the key or the id is not found.
+#    Find ids with:  ./find_channel.sh "sport plus"
+# SSpoPlus1TR => 12345
+# SSpoPlus2TR => 12346, S.Sport.Plus.2.tr

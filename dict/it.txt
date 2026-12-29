@@ -1,0 +1,64 @@
+# it.txt - Italian (starter set)
+calcio = футбол
+pallacanestro = баскетбол
+basket = баскетбол
+pallavolo = волейбол
+ciclismo = велоспорт
+formula 1 = формула 1
+partita = матч
+sintesi = обзор
+!notizie = новости
+!telegiornale = новости
+!meteo = погода
+!serie tv = сериал
+!stagione = сезон
+!episodio = серия
+!documentario = документальный фильм
+!cartoni animati = мультфильмы
+in diretta = прямой эфир
+diretta = прямой эфир
+
+campionato italiano serie a = Итальянская Серия А
+campionato = чемпионат
+puntata = выпуск
+puntata del = выпуск от
+
+gara = гонка
+giorno = день
+notizie = новости
+meteo = погода
+
+san paolo = Сан-Паулу
+
+italia = Италия
+francia = Франция
+
+germania = Германия
+
+magia = магия
+programma = программа
+ciclocross = велокросс
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+speciale = Спецвыпуск
+finale singolare = Одиночный финал
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+che tempo fa = Какая погода
+
+# --- batch 2 (2026-11-14)
+semifinale = полуфинал
+
+# --- 2026-12-20 pack
+unomattina in famiglia = Доброе утро всей семьёй
+è sempre mezzogiorno = Всегда полдень
+concerto di natale dalla camera dei deputati = Рождественский концерт в Палате депутатов
+rassegna stampa = Обзор прессы
+storie italiane = Итальянские истории
+finale femminile = финал, женщины
+finale maschile = финал, мужчины
+finals barcellona = Финалы, Барселона
+prova a non ridere = Попробуй не засмеяться
+la storia di angelo bergamonti = История Анджело Бергамонти
+slalom maschile = слалом, мужчины
+1a manche = 1-я попытка

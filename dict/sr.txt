@@ -1,0 +1,125 @@
+# sr.txt - Serbian / Croatian / Bosnian (Latin script), e.g. Arena Sport style titles
+# "Manchester City – Brighton. Fudbal. ENGLESKI LIGA KUP"
+fudbal = футбол
+nogomet = футбол
+američki fudbal = американский футбол
+košarka = баскетбол
+basket 3x3 = баскетбол 3x3
+hokej = хоккей
+rukomet = гандбол
+odbojka = волейбол
+vaterpolo = водное поло
+plivanje = плавание
+biciklizam = велоспорт
+automobilizam = автоспорт
+atletika = лёгкая атлетика
+boks = бокс
+grupna faza = групповой этап
+polufinale = полуфинал
+četvrtfinale = четвертьфинал
+osmina finala = 1/8 финала
+uživo = прямой эфир
+pregled nedelje = обзор недели
+pregled kola = обзор тура
+pregled = обзор
+sažetak = обзор
+sportske vesti = спортивные новости
+sportske vijesti = спортивные новости
+specijal = спецвыпуск
+vremenska prognoza = прогноз погоды
+!vesti = новости
+!vijesti = новости
+
+španska liga = испанская лига
+francuska liga = французская лига
+nemačka liga = немецкая лига
+italijanska liga = итальянская лига
+talijanska liga = итальянская лига
+engleska liga = английская лига
+engleski liga kup = Кубок английской лиги
+škotski liga kup = Кубок шотландской лиги
+švajcarska liga = швейцарская лига
+holandska liga = голландская лига
+turska liga = турецкая лига
+evroliga = Евролига
+evrokup = Еврокубок
+aba liga = АБА-лига
+liga šampiona = Лига чемпионов
+uefa liga šampiona = Лига чемпионов УЕФА
+uefa liga evrope = Лига Европы УЕФА
+liga evrope = Лига Европы
+liga nacija = Лига наций
+liga prvaka = Лига чемпионов
+europa liga = Лига Европы
+superliga = Суперлига
+prva liga telemach = Первая лига Telemach
+europsko prvenstvo = чемпионат Европы
+prvenstvo = чемпионат
+
+utakmica = матч
+mjesto = место
+polufinala = полуфиналы
+finale = финал
+emisija = передача
+deo = часть
+kola = тура
+žene = женщины
+muškarci = мужчины
+kratki program = короткая программа
+slobodni program = произвольная программа
+klizanje = фигурное катание
+odbojka na pesku = пляжный волейбол
+bejzbol = бейсбол
+lige prvaka = лиги чемпионов
+
+američki nogomet = американский футбол
+američki = американский
+prvi deo = первая часть
+drugi deo = вторая часть
+za = за
+neuspjeh prvaka = Неудача чемпиона
+zviždaljka = Свисток
+van kadra = Вне состава
+sport bez granica = Спорт без границ
+mi živimo za nogomet = Мы живём ради футбола
+mi živimo za košarku = Мы живём ради баскетбола
+one žive za sport = Они живут спортом
+
+škotska liga = Шотландская лига
+španjolska liga = Испанская лига
+njemačka liga = Немецкая лига
+grčka liga = Греческая лига
+liga konferencija = Лига конференций
+klasici premijer lige = Классика Премьер-лиги
+buduće zvezde arene = Будущие звёзды Арены
+dobre sportske priče = Добрые спортивные истории
+
+zona zdravog sporta = Зона здорового спорта
+sporta = спорта
+finalni dan = Финальный день
+
+# --- run21 supplement (deploy run 18, 2026-11-15)
+alpsko skijanje = Горные лыжи
+svetski kup = Кубок мира
+slalom = Слалом
+trka = Гонка
+
+# --- 2026-11-15: Serbian clubs are written in a form a Russian reader cannot guess -> Russian
+crvena zvezda = Црвена Звезда
+partizan = Партизан
+vojvodina = Войводина
+radnički niš = Раднички Ниш
+mladost = Младость
+
+# --- 2026-12-06 pack2
+skijaški skokovi = прыжки с трамплина
+skijaško trčanje = лыжные гонки
+visla = Висла
+biver krik = Бивер-Крик
+hohfilcen = Хохфильцен
+trondhajm = Тронхейм
+spust = скоростной спуск
+veleslalom = гигантский слалом
+potera = гонка преследования
+klasik = классика
+snuker = снукер

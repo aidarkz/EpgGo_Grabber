@@ -1,0 +1,27 @@
+# sq.txt - Albanian (starter set)
+futboll = футбол
+basketboll = баскетбол
+volejboll = волейбол
+hendboll = гандбол
+tenis = теннис
+sport = спорт
+lajme = новости
+lajmet = новости
+lajmet e sportit = спортивные новости
+moti = погода
+drejtpërdrejt = прямой эфир
+përsëritje = повтор
+përmbledhje = обзор
+ndeshje = матч
+ndeshja = матч
+gjysmëfinale = полуфинал
+çerekfinale = четвертьфинал
+finale = финал
+sezoni = сезон
+episodi = серия
+dokumentar = документальный фильм
+film = фильм
+seriali = сериал
+liga e kampionëve = Лига чемпионов
+kupa = кубок
+kampionati = чемпионат

@@ -1,0 +1,126 @@
+# fr.txt - French (starter set)
+football = футбол
+basket = баскетбол
+basketball = баскетбол
+handball = гандбол
+cyclisme = велоспорт
+formule 1 = формула 1
+!sports = спорт
+match = матч
+résumé = обзор
+!actualités = новости
+!infos = новости
+!météo = погода
+!série = сериал
+!saison = сезон
+!épisode = серия
+!documentaire = документальный фильм
+!dessin animé = мультфильм
+!dessins animés = мультфильмы
+en direct = прямой эфир
+basket ball = баскетбол
+football américain = американский футбол
+football americain = американский футбол
+rugby à xv = регби
+
+aucune diffusion n'est prévue pour le moment = В данный момент передач нет
+pas de diffusion = Нет передачи
+emission du = передача от
+émission = передача
+allemagne = Германия
+espagne = Испания
+
+émission du lundi = Выпуск в понедельник
+émission du mardi = Выпуск во вторник
+émission du mercredi = Выпуск в среду
+émission du jeudi = Выпуск в четверг
+émission du vendredi = Выпуск в пятницу
+émission du samedi = Выпуск в субботу
+émission du dimanche = Выпуск в воскресенье
+émission du = Выпуск от
+finale = финал
+coupe = кубок
+championnat = чемпионат
+foot = футбол
+vivez en direct = Смотрите в прямом эфире
+
+haute couture = высокая мода
+euroligue masculine = Евролига среди мужчин
+euroligue = Евролига
+
+ma super ligue 1 = Моя супер Лига 1
+lundi = понедельник
+mardi = вторник
+mercredi = среда
+jeudi = четверг
+vendredi = пятница
+samedi = суббота
+dimanche = воскресенье
+
+la nuit des gitans = Ночь цыган
+saint etienne = Сент-Этьен
+
+fin des programmes = Конец программ
+programmes = программы
+
+# --- run9 surgical supplement (finalizes the 2026-11-12 iteration)
+le plus grand des spectacles = величайшее из зрелищ
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+pile ou face = Орёл или решка
+météo = погода
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+la chaîne officielle de l'olympique lyonnais = Официальный канал Олимпик Лион
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+tous les buts de la coupe du monde = Все голы чемпионата мира
+jour de foot = Футбольный день
+prévisions pour le lendemain = Прогноз на завтра
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+programme libre = Произвольная программа
+messieurs = мужчины
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+le mag = Журнал
+
+# --- run15 supplement (deploy run 14, 2026-11-15)
+fantômes à la maison = Призраки в доме
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+des petits commerçants nous arnaquent = Мелкие торговцы нас обманывают
+
+# --- 2026-12-06 pack2
+euro féminin = чемпионат Европы среди женщин
+
+# --- 2026-12-20 pack
+le noël d'alice au pays des merveilles = Рождество Алисы в Стране чудес
+l'info maintenant = Новости сейчас
+le téléjournal = Тележурнал
+les comptines de molang = Считалочки Моланг
+scènes de ménages = Семейные сцены
+miffy et ses amis = Миффи и её друзья
+la matinale = Утреннее шоу
+histoire de noces = История свадеб
+petits plats en équilibre = Сбалансированные блюда
+laissez-vous guider = Позвольте себя направить
+histoires et leçons = Истории и уроки
+les dalton = Далтоны
+hôtel transylvanie: la série = Отель Трансильвания: сериал
+enfants et écrans, les recommandations = Дети и экраны: рекомендации
+chaîne événementielle pour suivre tous les matches en direct = Событийный канал: все матчи в прямом эфире
+match après match = Матч за матчем
+invitation au voyage = Приглашение к путешествию
+coupe de france = Кубок Франции
+hockey sur glace = хоккей
+
+# --- 2026-12-30 pack
+coupe du monde féminine de ski alpin = Кубок мира по горнолыжному спорту, женщины
+slalom dames = Слалом, женщины
+2e manche = 2-я попытка
+saut à ski = Прыжки с трамплина
+tournée des 4 tremplins = Турне четырёх трамплинов
+football : ligue des champions féminine = Футбол: женская Лига чемпионов
+ligue des champions féminine = Женская Лига чемпионов
+show sur glace = Шоу на льду

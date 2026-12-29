@@ -1,0 +1,441 @@
+# de.txt - German (starter set, extend from your own EPG)
+fußball = футбол
+fussball = футбол
+basketball = баскетбол
+eishockey = хоккей
+handball = гандбол
+volleyball = волейбол
+radsport = велоспорт
+motorsport = автоспорт
+formel 1 = формула 1
+!spiel = игра
+zusammenfassung = обзор
+highlights = обзор
+!wiederholung = повтор
+!nachrichten = новости
+!wetter = погода
+!spielfilm = художественный фильм
+!staffel = сезон
+!folge = серия
+!dokumentation = документальный фильм
+!doku = документальный фильм
+!reportage = репортаж
+!trickfilm = мультфильм
+!zeichentrick = мультфильм
+unsere highlights = наши обзоры
+unsere = наши
+
+alle tore = все голы
+tore = голы
+alle spiele = все матчи
+rennen = гонка
+runde = раунд
+achtelfinale = 1/8 финала
+sendepause = перерыв в вещании
+programm wird noch angekündigt = программа будет объявлена позже
+momentan kein programm = передача временно отсутствует
+wetter = погода
+wettertrend = прогноз погоды
+deutschland = Германия
+österreich = Австрия
+schweiz = Швейцария
+australien = Австралия
+niederlande = Нидерланды
+brasilien = Бразилия
+argentinien = Аргентина
+polen = Польша
+schottland = Шотландия
+spongebob schwammkopf = Губка Боб Квадратные Штаны
+grizzy und die lemminge = Гризли и лемминги
+malcolm mittendrin = Малкольм в центре внимания
+die fantastische welt von gumball = Удивительный мир Гамбола
+
+halbzeit = перерыв
+frauen bundesliga = Женская Бундеслига
+
+deutschland wetter = Погода в Германии
+schweiz wetter = Погода в Швейцарии
+österreich wetter = Погода в Австрии
+großwetterlage = Прогноз погоды
+wetterblick = Прогноз погоды
+wetterblick in europa = Прогноз погоды в Европе
+die highlights = обзор
+helfer auf vier pfoten = Помощники на четырёх лапах
+retter auf vier pfoten = Спасатели на четырёх лапах
+eiskunstlauf = фигурное катание
+leichtathletik = лёгкая атлетика
+biathlon = биатлон
+skispringen = прыжки с трамплина
+langlauf = лыжные гонки
+meisterschaft = чемпионат
+weltmeisterschaft = чемпионат мира
+europameisterschaft = чемпионат Европы
+dfb-pokal = Кубок Германии
+zeitraffer = таймлапс
+europa = Европа
+film = фильм
+saison = сезон
+
+livecams = веб-камеры
+liebe = любовь
+leben = жизнь
+athen = Афины
+neuseeland = Новая Зеландия
+gute nachrichten = Добрые новости
+gute nachrichten vom planeten = Добрые новости с планеты
+aktuell = актуальное
+frankenschau = Франкеншау
+bleib cool = Оставайся крутым
+heute retten wir die welt = Сегодня мы спасаем мир
+ein bisschen = немного
+grüne künstliche intelligenz = Зелёный искусственный интеллект
+
+wetterblick um die welt = Прогноз погоды по всему миру
+wetter.com livecams = Wetter.com веб-камеры
+wetter.com livecams zeitraffer = Wetter.com веб-камеры таймлапс
+geheimnisse der gerichtsmedizin = Тайны судебной медицины
+geheimnisse der tiefe = Тайны глубин
+die tom und jerry show = Шоу Тома и Джерри
+tom und jerry = Том и Джерри
+die cartoon-serie = Мультсериал
+mexiko = Мексика
+tag = день
+heute = сегодня
+shaun das schaf = Барашек Шон
+rote rosen = Красные розы
+krimiserie = детективный сериал
+istanbul = Стамбул
+teil = часть
+marokko = Марокко
+entdecke die welt = Открой мир
+meine geschichte = Моя история
+guten morgen = Доброе утро
+wetter.com = wetter.com
+
+wetter vor acht = Погода в восемь
+wetterbericht = Прогноз погоды
+am morgen = утром
+am abend = вечером
+league world cup der frauen = Женский Кубок мира по регби-лиге
+die welt am morgen = Мир утром
+
+die welt am abend = Мир вечером
+das wetter im ersten = Погода на Первом
+wettervorhersage = Прогноз погоды
+schätze der welt = Сокровища мира
+klein gegen groß = Маленькие против больших
+abenteuer brasilien = Приключения в Бразилии
+expedition ins unbekannte = Экспедиция в неизвестность
+fis ski alpin weltcup = Горнолыжный Кубок мира FIS
+richter alexander hold = Судья Александр Хольд
+das strafgericht = Уголовный суд
+so schmeckt die welt = Вкусы мира
+wildes alaska = Дикая Аляска
+swr aktuell = SWR актуальное
+frauen = женщины
+wirtschaft = экономика
+spezial = спецвыпуск
+feuerwache = Пожарная часть
+erdmännchen = Сурикаты
+fährpassagen = Паромные переправы
+lokalzeit = Региональные новости
+
+die simpsons = Симпсоны
+simpsons = Симпсоны
+chipmunks = бурундуки
+expedition in die heimat = Экспедиция на родину
+kochen mit anixe = Готовим с Anixe
+weihnachten = Рождество
+die abenteuer des jungen marco polo = Приключения юного Марко Поло
+amerika = Америка
+
+geld = деньги
+geld liegt = деньги лежат
+trödeltrupp = Барахольщики
+mord = убийство
+freundschaft = дружба
+loyalität = лояльность
+helden = герои
+verbrechen = преступления
+im visier = в прицеле
+zwei = два
+drei = три
+hier = здесь
+unser = наш
+große = большой
+kleine = маленькие
+unglaubliche = невероятное
+unerklärliche = необъяснимые
+phänomene = феномены
+wunder = чудо
+blaues = синее
+magie = магия
+nacht = ночь
+anwälte der toten = Адвокаты мёртвых
+bibel = Библия
+botschaften = послания
+einfach = просто
+feuer = огонь
+kaffee = кофе
+küche = кухня
+garten = сад
+natur = природа
+natur im garten = Природа в саду
+kunst = искусство
+schlager = шлягеры
+schönsten = самые красивые
+schneller = быстрее
+mehr = больше
+überleben = выживание
+weihnachtsmann = Дед Мороз
+weihnachtsprinz = рождественский принц
+hinter den kulissen = За кулисами
+hinter gittern = За решёткой
+auf der spur = по следу
+im keller = в подвале
+im einsatz = в деле
+jedes detail zählt = каждая деталь важна
+aller = всех
+zeiten = времён
+größten = крупнейших
+im november = в ноябре
+welt am mittag = Мир днём
+baden = Баден
+württemberg = Вюртемберг
+rheinland = Рейнланд
+pfalz = Пфальц
+niedersachsen = Нижняя Саксония
+autobahnpolizei = автодорожная полиция
+kobra = Кобра
+alarm = тревога
+tiere = животные
+bauen und wohnen = Строительство и жизнь
+traumhaus = дом мечты
+stunde = час
+jugendgericht = Молодёжный суд
+dokusoap = доку-сериал
+macht = власть
+abendschau = Вечерний обзор
+
+profis = профи
+der trödeltrupp = Барахольщики
+das geld liegt = деньги лежат
+alarm für cobra 11 = Патруль Кобра 11
+die autobahnpolizei = автодорожная полиция
+der frauenknast = женская тюрьма
+minuten = минуты
+
+halbfinale = полуфинал
+polizei = полиция
+stadt = город
+journal = журнал
+thüringen = Тюринген
+voll = полностью
+verschleiert = скрытая
+spät = поздно
+zu spät = слишком поздно
+willkommen = добро пожаловать
+reise = путешествие
+familie = семья
+norden = север
+angebot = предложение
+angebote = предложения
+kompakt = кратко
+hobby = хобби
+familiengericht = семейный суд
+salzburger dom = Зальцбургский собор
+ärzte ohne grenzen = Врачи без границ
+verbotene liebe = Запретная любовь
+blickpunkt sport = Обзор спорта
+schätze aus aller welt = Сокровища всего мира
+
+# --- run9 surgical supplement (finalizes the 2026-11-12 iteration)
+pfandhaus = ломбард
+welt der wunder = Мир чудес
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+europa im blickpunkt = Европа в фокусе
+und die chipmunks = и бурундуки
+schnell ermittelt = Быстро расследуется
+blaulicht = Мигалки
+genuss weltweit = Вкусы мира
+nordreportage = Северный репортаж
+im namen des gesetzes = Во имя закона
+fernab des gesetzes = Вдали от закона
+kommissare im einsatz = Комиссары на службе
+morden im norden = Убийства на севере
+auf streife = В патруле
+richterin barbara salesch = Судья Барбара Залеш
+verklag mich doch = Подавай на меня в суд
+schlechte erziehung = Плохое воспитание
+tödliche online-begegnungen = Смертельные встречи онлайн
+afrikas wilde schönheit = Дикая красота Африки
+der weg des jaguars = Путь ягуара
+mein haus in alaska = Мой дом на Аляске
+der nord-ostsee-kanal = Кильский канал
+zeugin der zeit = Свидетель эпохи
+wiener wildnis = Дикая природа Вены
+das angebot des tages = Предложение дня
+meine meinung = Моё мнение
+gewinnzahlen = Выигрышные номера
+deutsche fernsehlotterie = Немецкая телевизионная лотерея
+ein käfig voller helden = Герои Хогана
+angebote vor dem black friday = предложения перед Чёрной пятницей
+regionalmagazin = региональный журнал
+der ukraine-krieg = Война в Украине
+eine nation leistet widerstand = Одна нация сопротивляется
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+sportmagazin = спортивный обзор
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+reisen mit kreta.de = Путешествия с Kreta.de
+tipps = Советы
+clever kochen mit sarah brandner = Кулинария с Сарой Бранднер
+abenteuerzeit mit finn und jake = с Финном и Джейком
+festliche outdoor-dekorationen = Праздничные уличные украшения
+hallo niedersachsen = Привет, Нижняя Саксония
+hier kommen die batwheels = Вот и Бэтвилс
+auf der anklagebank = на скамье подсудимых
+kulinarische abenteuer = Кулинарные приключения
+die härtesten fälle = Самые сложные дела
+bitte melde dich = Пожалуйста, откликнись
+willkommen bei sonnenklar.tv = Добро пожаловать на sonnenklar.TV
+rote sofa = Красный диван
+bugs bunnys baumeister = Строители Багза Банни
+kräutergarten = Огород зелени
+maulwurf moley = Крот Молли
+die letzte reise = Последнее путешествие
+dem himmel entgegen = К небу
+hochhäuser der welt = Небоскрёбы мира
+sing mit = Пой со мной
+klimakrise = Климатический кризис
+unser neues normal = наша новая нормальность
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+die schatzsucher von oak island = Охотники за сокровищами острова Оук
+ninja warrior germany = Ниндзя-воин Германия
+die stärkste show deutschlands = Самое сильное шоу Германии
+schneller als die polizei erlaubt = Быстрее, чем позволяет полиция
+von der tat bis in die zelle = От преступления до камеры
+seifenkistenrennen = Гонки на мыльных болидах
+ein weihnachtswunder für tina = Рождественское чудо для Тины
+die heldenhafte reise des tapferen prinz ivandoe = Героическое путешествие отважного принца Ивандо
+feuerwehrmann sam = Пожарный Сэм
+schleswig-holstein magazin = Журнал Шлезвиг-Гольштейн
+bericht aus berlin = Репортаж из Берлина
+nordmagazin = Журнал Севера
+zdf-mittagsmagazin = Дневной журнал ZDF
+hitlers leibarzt = Личный врач Гитлера
+teleshoppingsendung = Телемагазин
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+die irwins = Семья Ирвинов
+das herz manhattans = Сердце Манхэттена
+rausch der ekstase = Опьянение экстазом
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+auf dem mekong durch laos = По Меконгу через Лаос
+vor neufundland = Перед Ньюфаундлендом
+amerikas gruseligste häuser = Самые жуткие дома Америки
+die psyche der serienkiller = Психика серийных убийц
+super-g herren = Супергигант, мужчины
+super-g = Супергигант
+die stillen mörder = Тихие убийцы
+pettersson und findus = Петсон и Финдус
+kikaninchen schnipselwelt = Кикининчен — Мир аппликаций
+die nanny = Няня
+olympische winterspiele = Зимние Олимпийские игры
+auf den spuren des unerklärlichen = По следам необъяснимого
+schlitzohr von sherwood = Пройдоха из Шервуда
+galileo = Галилео
+sturm = Штурм
+mord ist ihr hobby = Она написала убийство
+einfach kochen mit mary = Готовим просто с Мэри
+alles was zählt classics = Всё, что важно. Классика
+alles was zählt = Всё, что важно
+das arch. museum heraklions = Археологический музей Ираклиона
+tour nach archanes = Экскурсия в Арканес
+ard-morgenmagazin = Утренний журнал ARD
+die schlimmsten serienkiller der welt = Худшие серийные убийцы мира
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+das unerklärliche mit william shatner = Необъяснимое с Уильямом Шетнером
+vox nachrichten = Новости VOX
+wirtschaft vor acht = Экономика до восьми
+rechtsmediziner decken auf = Судмедэксперты раскрывают
+das härteste pfandhaus detroits = Самый суровый ломбард Детройта
+
+# --- run15 supplement (deploy run 14, 2026-11-15)
+sächsische schweiz = Саксонская Швейцария
+aktueller bericht = Текущий репортаж
+die rosenheim-cops = Розенхаймские копы
+
+# --- run20 supplement (deploy run 17, 2026-11-15)
+riesenslalom = Гигантский слалом
+herren = мужчины
+el perro andaluz = Андалузский пёс
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+
+# --- run22 whole-title supplement (deploy run 19, 2026-11-15)
+!body code - die 5 größten geheimnisse deines körpers = Код тела - 5 главных секретов твоего тела
+hitlerjugend = Гитлерюгенд
+vom sportplatz an die front = со спортплощадки на фронт
+!charlotte knobloch - zeitzeugin und kämpferin = Шарлотта Кноблох - свидетельница эпохи и борец
+
+# --- batch 2 (2026-11-14)
+qualifikation = квалификация
+
+# --- 2026-12-06 pack2
+weltcup = Кубок мира
+tourenwagen = туринговые автомобили
+europameisterschaft der damen = чемпионат Европы среди женщин
+
+# --- 2026-12-07 pack
+franklin und freunde = Франклин и друзья
+meine freundin conni = Моя подруга Конни
+
+# --- 2026-12-20 pack
+sternstunden adventskalender = Адвент-календарь «Звёздные часы»
+weihnachtsverkauf angebot des tages vorschau = Рождественская распродажа: предложение дня, анонс
+so feiern wir weihnachten = Так мы празднуем Рождество
+die schwarzwaldklinik = Шварцвальдская клиника
+drei wünsche zum fest zurück ins weihnachtsglück = Три желания к празднику: возвращение в рождественское счастье
+run du kannst ihr nicht entkommen = Беги: тебе от неё не уйти
+anixe auf rädern = Anixe на колёсах
+csi den tätern auf der spur = CSI: по следам преступников
+die zauberhafte weihnachtsfee = Волшебная рождественская фея
+weihnachtsmann co kg = Санта-Клаус и Ко
+nordlichter kulinarisch skandinavisch = Северное сияние: кулинарное путешествие по Скандинавии
+die psyche eines mörders = Психика убийцы
+letzte chance black friday deals = Последний шанс: предложения «чёрной пятницы»
+ein wunder für jeden tag = Чудо на каждый день
+rauhnachtgeschichten bräuche mythen und legenden = Истории рауннахт: обычаи, мифы и легенды
+die kanzlei = Адвокатская контора
+wer ist andrew tate = Кто такой Эндрю Тейт
+die goldbergs = Голдберги
+gegen hass im netz = против ненависти в сети
+der doktor und das liebe vieh = Доктор и его зверушки
+die gefährlichsten schulwege der welt = Самые опасные дороги в школу в мире
+numb3rs die logik des verbrechens = Числа: логика преступления
+ski alpin = горные лыжи
+
+# --- 2026-12-20b pack
+verliebte leut' = Влюблённые
+tierisch beschäftigt = Животные при деле
+hexen hexen = Колдовство
+kaminer inside = Каминер изнутри
+heimat und herzblut = Родина и сердце
+bescherung = Рождественские подарки
+brennpunkt = Горячая тема
+kaufhaus = Универмаг
+gänget = Банда
+
+# --- 2026-12-30 pack
+freies training = Свободная практика
+gp ungarn = Гран-при Венгрии
+gp belgien = Гран-при Бельгии
+gp großbritannien = Гран-при Великобритании
+hinrunde = Первый круг
+gruppenphase = Групповой этап

@@ -1,0 +1,138 @@
+# tr.txt - Turkish (starter set)
+futbol = футбол
+basketbol = баскетбол
+voleybol = волейбол
+!spor = спорт
+maç = матч
+maç özeti = обзор матча
+özet = обзор
+!haberler = новости
+!haber = новости
+!hava durumu = погода
+!dizi = сериал
+!sezon = сезон
+!bölüm = серия
+!belgesel = документальный фильм
+canlı = прямой эфир
+!tekrar = повтор
+
+maç özetleri = обзоры матчей
+süper lig maç özetleri = Обзоры Суперлиги
+maç günü = Матч дня
+süper lig = Суперлига
+
+süper lig raporu = Обзор Суперлиги
+grizzy ve lemmingler = Гризли и лемминги
+
+lig = лига
+tanıtım = промо
+sezon = сезон
+haber = новости
+
+skor = счёт
+xəbər = новости
+gözlerini kapat = Закрой глаза
+kral şakir = Король Шакир
+kâşif dora = Даша-путешественница
+
+spor = Спорт
+
+uluslar ligi = Лиги наций
+gün ortası = Середина дня
+özetler = обзор
+
+spor ajansı = Спорт-агентство
+rubble ve ekibi = Крепыш и команда
+
+şarkılar = песни
+kafiyeler = рифмы
+evde = дома
+neşeli = весёлые
+hayvanlar = животные
+bülteni = бюллетень
+özetleri = обзоры
+koyun = барашек
+hızlı = быстрый
+bant = Реклама
+şampiyonlar = чемпионов
+istanbul muhafızları = Стражи Стамбула
+avrupa'da türk takımları = Турецкие команды в Европе
+ailesi = семья
+çöllerde = в пустыне
+
+haftanın golleri = Голы недели
+ekonomi = экономика
+gündем = повестка дня
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+günün içinden = В течение дня
+iş dünyası = Мир бизнеса
+opal avcıları = Охотники за опалом
+hızlı ayaklar = Быстрые ноги
+tek başına = В одиночку
+yeni bölüm = Новый эпизод
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+tom ve jerry şov = Шоу Тома и Джерри
+tom ve jerry = Том и Джерри
+var mısın yok musun = Есть или нет
+yaşasın hafta sonu = Да здравствуют выходные
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+hayatın içinden = Из жизни
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+alp disiplini dünya kupası = Кубок мира по горным лыжам
+
+# --- 2026-12-06 pack2
+ormana hoş geldin = добро пожаловать в лес
+ada kaşifleri = исследователи острова
+yan görevler = побочные задания
+haber bülteni = выпуск новостей
+spor bülteni = спортивный выпуск
+
+# --- 2026-12-20 pack
+bu nasıl restoran son şans = Что за ресторан: последний шанс
+gündüz gece = День-ночь
+kütük evlerde yaşam = Жизнь в бревенчатых домах
+hava yol para durumu = Погода, дороги, финансы
+bir kış masalı = Зимняя сказка
+!devre arası = Перерыв между таймами
+spor gündemi = Спортивная повестка
+hafta sonu haberleri = Новости выходного дня
+haber saati = Час новостей
+muhteşem taş evler = Великолепные каменные дома
+gelinim mutfakta = Моя невестка на кухне
+tarifsiz lezzetler = Вкусы без рецепта
+trafik kültürü = Культура дорожного движения
+dijital hayat = Цифровая жизнь
+süper lig analiz = Анализ Суперлиги
+teknik analiz = Технический анализ
+maç başlıyor = Матч начинается
+dev maça doğru = К большому матчу
+belgesel kuşağı = Документальный блок
+iskoçya açık = Открытый чемпионат Шотландии
+namaz vakti = Время намаза
+ekonomi terimleri = Экономические термины
+günlük hayat bilimi = Наука повседневной жизни
+sporun bilimi = Наука спорта
+sporun bilimi = Наука спорта
+hayatta her şey var = В жизни всё есть
+gürültü ailesi = Шумная семейка
+maşa ile koca ayı = Маша и Медведь
+sünger bob kare pantolon = Губка Боб Квадратные Штаны
+süngerbob kare pantalon = Губка Боб Квадратные Штаны
+ormanın kitabı = Книга джунглей
+takım oyunu = Командная игра
+rüya gibi evler = Дома как во сне
+hayallerinin peşinde = В погоне за мечтами
+salyangoz izi = След улитки
+görevimiz şato = Наша миссия — замок
+denizaltı kaşifleri yansıyan uçurum = Подводные исследователи: Отражённая бездна
+açık ateş = Открытый огонь
+
+# --- 2026-12-30 pack
+!reklam = Реклама
+kamu spotu = Социальная реклама
+özel röportaj = Эксклюзивное интервью
+gündem futbol = Футбольная повестка

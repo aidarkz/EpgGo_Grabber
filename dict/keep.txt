@@ -1,0 +1,1118 @@
+# keep.txt - phrases that must NEVER be translated (brands, channel-like names).
+# One phrase per line, case-insensitive. Longest match wins over the dictionaries.
+BBC News
+DW News
+Sky News
+NHK Newsline
+CNN News
+Fox News
+Goal Rush
+Match of the Day
+Good Morning Football
+Inside College Football
+National Rugby League
+Golf Central
+Premier Padel
+Prudential Hong Kong Tennis Open
+NBA on NBC
+Sportsnet Central
+Football Focus
+
+NBA Today
+NFL Game Day
+NFL GameDay
+NFL Live
+NFL Total Access
+College Football Live
+Women's Football Weekly
+Late Football Club
+Hockey Central Tonight
+Sky Sports News
+Sky Sports Football
+SportsCenter
+Sports Unlimited
+Monday Night Football
+Sunday Night Football
+Thursday Night Football
+Inside The NBA
+Inside The NFL
+NBA Countdown
+MLB Tonight
+NHL Tonight
+Soccer Saturday
+Goals on Sunday
+Match of the Day 2
+Premier League World
+Scoreline
+Serie A Inside
+
+The Game 365
+The Big Interview
+ONE Championship
+ONE Friday Fights
+League of Legends
+Noticias 24H
+Sport Klub
+FashionTV
+EA Sports
+Digi Sport
+Pro TV
+scooore
+BG League
+ICC Women's World Cup
+ICC Women's World Cup Cricket
+ICC Women's T20 World Cup
+
+Tennis Channel
+Tennis Channel Live
+Tennis Channel Live at the Finals
+Premier League Show
+Prima Sport
+beIN SPORTS
+Intel Extreme Masters
+National Geographic
+Red Bull
+NHL On The Fly
+SportsCentre
+Center Court
+First Take
+Squawk Box
+Monday Night Countdown
+Monday Night Postgame
+Comedy Central
+United Rugby Championship
+heute - in Deutschland
+alle wetter
+CNN Newsroom
+E60
+Trendyol
+William Hill
+Betclic
+
+Fashion TV
+Fashion Buzz
+Fashion Code
+Fashion Evolution
+Fashion First
+Fashion Stars
+Fashion Unfiltered
+Trending Today
+Show Time
+Match Game
+Pro Football Talk
+The Catch-Up Show
+The TV Show
+World Snooker Tour
+International Championship
+America Now
+America First
+Squawk Box Europe
+2 Brothers on the 4th Floor
+Modern Talking
+Women's Open
+Super Sunday
+World Athletics
+Russia Live
+ABC News
+CBS News
+NBC News
+CNBC
+Bloomberg
+Euronews
+France 24
+
+De Facto
+
+Tale e Quale Show
+Big News
+PL Stories
+Hudson & Rex
+Magenta Sport
+NBA Action
+Lang Lang
+Ridiculousness
+TOTO Japan Classic
+Soccer Box
+LaLiga HyperMotion
+Hardcore Pawn
+Looney Tunes
+The Inside Line
+Teen Mom
+Guinness World Records
+Scooby-Doo
+Cartoon Network
+NFL Extra
+NDR Info
+My Lottery Dream Home
+Impractical Jokers
+Young Sheldon
+Bob's Burgers
+Futurama
+Dragon Ball Super
+Henry Danger
+MasterChef
+Tivibu Spor
+VriendenLoterij
+The Day
+The Open
+
+Global Week-End
+Saturday Night Live
+Squawk Box Asia
+Sky Sports FC
+TNT Sports
+The Masters
+The Premier League Show
+LaLiga Nations
+World Of Freesports
+Friday Night Football
+Planet Earth Live
+Doc Martin
+Rolex
+Viaplay
+efbet
+myTeamTV
+Direct Talk
+The Biggest Game
+90 Day
+
+This Christmas
+On Tour
+Top Speed Classic
+Die Neue Looney Tunes Show
+The Looney Tunes Show
+The Great Canadian Baking Show
+Great Canadian Baking Show
+CNN This Morning
+CTV Your Morning
+Global News Morning
+Süper Spor
+Special Dance Version
+ABC News Live First
+One World
+AIG Women's Open
+
+Bein
+Digi
+Tagesschau
+Britney Spears
+Ballermann
+Liiga
+NZZ Format
+TV total
+GEO Reportage
+The Listening Post
+Voetbalpraat
+Judy Justice
+Kiff
+Billy Bam Bam
+SuperKitties
+Larva
+Dora
+The Stream
+Full Impact
+Looney Tunes Cartoons
+Rock am Ring
+BBC News at Ten
+Admiral Bundesliga
+Scooby
+Super Bowl
+World Series
+Monday Night
+
+Real Madrid
+Bayern München
+Bayern Munich
+Borussia Dortmund
+Bayer Leverkusen
+Paris Saint Germain
+Aston Villa
+Crystal Palace
+Real Sociedad
+Real Betis
+Rayo Vallecano
+Atlético de Madrid
+Atletico Madrid
+Deportivo Alavés
+Queens Park Rangers
+Nottingham Forest
+West Ham United
+West Bromwich Albion
+Wolverhampton Wanderers
+Bolton Wanderers
+Derby County
+Young Boys
+Estrella Roja
+Estrela de Amadora
+Lech Poznań
+Legia Warszawa
+Górnik Zabrze
+CSKA Sofia
+Panathinaikos
+Baskonia
+Fenerbahce
+Zalgiris
+Rot-Weiss Essen
+Hamburger SV
+Tottenham Hotspur
+Lion City Sailors
+San Antonio
+chelsea
+arsenal
+liverpool
+everton
+tottenham
+leeds
+fulham
+bournemouth
+brighton
+sunderland
+coventry
+ipswich
+hull
+sheffield
+wolverhampton
+derby
+aston
+villa
+palace
+crystal
+bayern
+dortmund
+borussia
+leverkusen
+bayer
+freiburg
+leipzig
+schalke
+mainz
+stuttgart
+hoffenheim
+werder
+köln
+hamburg
+frankfurt
+berlin
+union
+marseille
+lyon
+lens
+monaco
+salzburg
+benfica
+porto
+sporting
+ajax
+feyenoord
+cambuur
+sparta
+slavia
+praha
+galatasaray
+legia
+warszawa
+poznań
+lech
+jagiellonia
+białystok
+częstochowa
+sevilla
+villarreal
+getafe
+celta
+levante
+osasuna
+betis
+elche
+espanyol
+valencia
+fiorentina
+genoa
+sassuolo
+udinese
+venezia
+monza
+bologna
+parma
+como
+lazio
+napoli
+roma
+inter
+milan
+atalanta
+cagliari
+cluj
+sabah
+dinamo
+copenhagen
+twente
+heerenveen
+lille
+brest
+toulouse
+strasbourg
+auxerre
+troyes
+le mans
+swansea
+aberdeen
+hearts
+watford
+middlesbrough
+burnley
+millwall
+norwich
+bristol
+cardiff
+fleetwood
+cheltenham
+brentford
+wrexham
+wolves
+raków
+wisła
+kraków
+cracovia
+gks
+katowice
+widzew
+łódź
+pogoń
+szczecin
+zagłębie
+lubin
+wieczysta
+zabrze
+rzeszów
+zaksa
+kędzierzyn
+koźle
+asseco
+resovia
+trabzonspor
+budućnost
+anderlecht
+geneve
+servette
+fribourg
+girona
+bilbao
+tenerife
+malaga
+rostock
+sölden
+eintracht
+hsv
+zte
+mtk
+virtus
+utd
+albion
+hotspur
+wanderers
+elversberg
+paris
+london
+stockholm
+munich
+münchen
+shanghai
+budapest
+adelaide
+perth
+prague
+california
+hawaii
+yukon
+dakar
+sacramento
+Golden State Warriors
+Oklahoma City Thunder
+Portland Trail Blazers
+raptors
+blazers
+grizzlies
+timberwolves
+pelicans
+nuggets
+pacers
+clippers
+lakers
+knicks
+cavaliers
+spurs
+mavericks
+rockets
+warriors
+celtics
+nets
+suns
+kings
+bears
+bulls
+giants
+vikings
+cowboys
+lions
+hornets
+hawks
+packers
+patriots
+seahawks
+commanders
+eagles
+bills
+ravens
+falcons
+bengals
+dolphins
+brewers
+rays
+strikers
+scorchers
+sixers
+columbus
+chicago
+toronto
+montreal
+boston
+brooklyn
+cleveland
+milwaukee
+minnesota
+memphis
+orlando
+miami
+houston
+denver
+utah
+indiana
+oklahoma
+phoenix
+portland
+atlanta
+washington
+seattle
+tampa bay
+green bay
+michael
+george
+david
+john
+tim
+jim
+chris
+steven
+bobby
+mark
+jack
+paul
+anna
+zoe
+otto
+rick
+joyce
+anthony
+alex
+jackson
+mike
+danny
+jamie
+mateusz
+mona
+wilson
+kyren
+walker
+oliver
+tyson
+kimi
+elvira
+korzh
+hammali
+navai
+zivert
+leningrad
+yosso
+onrait
+jay
+rocky
+brown
+robin
+lana
+elizabeti puči
+basia i bartek
+tiger woods
+bear grylls
+dazn
+bybit
+kia
+toyota
+audi
+mercedes
+porsche
+cadillac
+ford
+ferrari
+mcdonald's
+pokerstars
+kit kat
+veritasium
+sailgp
+ducktv
+tring
+eska
+autospeed
+fastzone
+norstream
+digipedia
+netbusters
+futuris
+brisant
+docfilm
+sportsnite
+magentatv
+unxplained
+watzmann
+curiosity
+ingenuity
+perseverance
+folx
+crosstalk
+xplore
+angry birds
+miraculous world
+the last of us
+last man standing
+pardon the interruption
+the proof is out there
+regular show
+beat bobby flay
+adult swim
+iron maiden
+walk the moon
+fun factory
+brooklyn bounce
+slava marlow
+the limba
+andy panda
+miyagi
+purple disco machine
+little big
+geordie shore
+grey's anatomy
+rick and morty
+lana del rey
+have i got news for you
+joyce meyer
+hartz und herzlich
+bares für rares
+hubert und staller
+the incredible dr. pol
+camera café
+the prodigy
+assassins creed
+buten un binnen
+dahoam is dahoam
+tout le monde veut prendre sa place
+fixer upper
+renovation goldmine
+all in the family
+family house hunt
+world poker tour
+pawn stars
+single story
+fbi
+ncis
+fia
+ntv
+hartz
+fiskedestination
+
+Philadelphia Eagles
+California Aerials
+Valencia Basket
+Yukon Men
+Barcelona
+
+vista terra
+world insight
+mina de passe
+lädle
+draftkings
+unplugged
+barbapapa
+glücksbärchis
+lasexta
+superprestige
+chanel
+club med
+hockeyallsvenskan
+bargain block
+xmas playlist
+freed from desire
+right in the night
+you're my heart you're my soul
+chicago fire
+rookie blue
+the neighborhood
+see no evil
+the next step
+love it or list it
+expedition unknown
+come dine with me
+atomic heart
+god of war
+dark souls
+nissan juke
+
+a-list
+lofi
+
+# --- run9 surgical supplement (finalizes the 2026-11-12 iteration)
+field pass
+heute journal
+wall street week
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+YouTube
+max
+ClubWPT
+napalm records
+zuffa boxing
+crown jewel
+truth or fake
+informe plus
+puro cuatro
+gp confidential
+tele-gym
+münzengalerie reppa
+sterling
+ana marija
+hey bear sensory
+mona and sketch
+tribal trails
+giggle wiggle
+dayside
+nightside
+lucky
+toxic
+overprotected
+i will understand
+from the bottom of my broken heart
+get up
+kicia kocia
+robogobo
+the wayans bros
+cheri cheri lady
+scott van pelt
+laura kuenssberg
+jimmy floyd hasselbaink
+lady bitch ray
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+gala
+slumber party
+oops i did it again
+till the world ends
+sometimes
+scream
+shout
+don't let me be the last to know
+everybody get up
+i'm the problem
+me against the music
+hold it against me
+klubbheads
+alice deejay
+iggy pop
+rod stewart
+space mix
+ultimate video mix
+tyler perry
+kelly clarkson
+peter schrager
+tanni grey
+michael roll
+amy childs
+lolo wood
+barbara wood
+frank soo
+chris billam smith
+saban
+lumumba
+tinashe
+house of ali
+little lola
+pushking community
+zillow gone wild
+camp woodward
+going underground
+scottish football social club
+the doomies
+the standard snowboard show
+history's x-files
+vegano hooligano
+fit famosos
+circus krone
+amfar gala
+trails to oishii tokyo
+american pickers
+choopies
+bad beats
+i hate christian laettner
+49ers
+infosport
+polsat
+biz
+rodzinka
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+will.i.am
+perfume
+ooh la la
+everytime
+womanizer
+do somethin'
+gimme more
+my prerogative
+pretty girls
+iggy azalea
+darkchild
+director's cut
+ten thousand lonely drums
+drive my car
+shake up christmas
+sic notícias
+ahoy
+lumumba’s
+monster loving maniacs
+maxsport
+iconcerts
+all blacks
+supersport
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+tropic like it's hot
+bare necessities
+queen anne
+kiku
+global grid
+kiss me once
+times square
+gearing up
+mute the silent
+witherfall
+woohoos
+bubble guppies
+beachfront bargain hunt
+blue's clues
+tyler perry's
+outtv
+newsnight
+checkin' it twice
+enterprise earth
+taffy
+optibet
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+princess of the night
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+somethin'
+cash cab
+workaholics
+cheaters
+telemundo
+of monsters and men
+mary berry
+do you wanna
+totalenergies
+dj mag
+vitdadora
+corner gas
+
+# --- run15 supplement (deploy run 14, 2026-11-15)
+kiku at the home
+beauty gala
+gefragt - gejagt
+ene mene bu
+lollipops
+family feud
+jet airliner
+outrageous
+geronimo's cadillac
+eat you alive
+
+# --- run16 supplement (deploy run 15, 2026-11-15)
+zwischen spessart und karwendel
+never grow old
+
+# --- run18 keeps (deploy run 16, 2026-11-15)
+flipi und die pilzlinge
+trio mit vier fausten
+die baumhaus-profis
+hausmeister krause
+
+# --- run20 supplement (deploy run 17, 2026-11-15)
+tbd
+wwe rivals
+dp world tour championship
+dp world tour
+# --- club names written in Latin stay as in the feed (2026-11-15)
+atlanta hawks
+boston celtics
+brooklyn nets
+charlotte hornets
+chicago bulls
+cleveland cavaliers
+dallas mavericks
+denver nuggets
+detroit pistons
+houston rockets
+indiana pacers
+la clippers
+los angeles clippers
+los angeles lakers
+la lakers
+memphis grizzlies
+miami heat
+milwaukee bucks
+minnesota timberwolves
+new orleans pelicans
+new york knicks
+orlando magic
+philadelphia 76ers
+phoenix suns
+sacramento kings
+san antonio spurs
+toronto raptors
+utah jazz
+washington wizards
+arizona cardinals
+atlanta falcons
+baltimore ravens
+buffalo bills
+carolina panthers
+chicago bears
+cincinnati bengals
+cleveland browns
+dallas cowboys
+denver broncos
+detroit lions
+green bay packers
+houston texans
+indianapolis colts
+jacksonville jaguars
+kansas city chiefs
+las vegas raiders
+los angeles chargers
+los angeles rams
+miami dolphins
+minnesota vikings
+new england patriots
+new orleans saints
+new york giants
+new york jets
+pittsburgh steelers
+san francisco 49ers
+seattle seahawks
+tampa bay buccaneers
+tennessee titans
+washington commanders
+anaheim ducks
+boston bruins
+buffalo sabres
+calgary flames
+carolina hurricanes
+chicago blackhawks
+colorado avalanche
+columbus blue jackets
+dallas stars
+detroit red wings
+edmonton oilers
+florida panthers
+los angeles kings
+minnesota wild
+montreal canadiens
+nashville predators
+new jersey devils
+new york islanders
+new york rangers
+ottawa senators
+philadelphia flyers
+pittsburgh penguins
+san jose sharks
+seattle kraken
+st louis blues
+tampa bay lightning
+toronto maple leafs
+utah mammoth
+vancouver canucks
+vegas golden knights
+washington capitals
+winnipeg jets
+adelaide strikers
+brisbane heat
+hobart hurricanes
+melbourne renegades
+melbourne stars
+perth scorchers
+sydney sixers
+sydney thunder
+los angeles dodgers
+new york yankees
+boston red sox
+chicago cubs
+houston astros
+atlanta braves
+toronto blue jays
+san diego padres
+new york mets
+philadelphia phillies
+manchester united
+manchester city
+newcastle united
+leeds united
+sheffield united
+juventus
+dodgers
+yankees
+celtic
+fenerbahçe
+borussia mönchengladbach
+
+# --- 2026-12-06 pack2
+s.w.a.t.
+new v sun
+new - sun
+new – sun
+comedy woman
+hunter x hunter
+culture beat
+captain jack
+la bouche
+ghost - cirice
+ghost - hunter's moon
+sweet dreams
+eiffel 65 - blue
+miyagi - captain
+the weekend wrap
+i see it first
+the highlight reel
+hello chef
+happy cafe
+night board
+born of osiris
+fear factory
+god is an astronaut
+lord of the lost
+scar of the sun
+swallow the sun
+napalm death
+bodom after midnight
+eyes wide open
+
+# --- 2026-12-07 pack
+kurzgesagt
+the halo effect
+transport league
+
+# --- 2026-12-20 pack
+cnn headline express
+savdhaan india india fights back
+blood actually a murder they hope mystery
+brighton hove albion
+ipswich town
+san francisco 49ers
+los angeles rams
+charlton athletic
+leicester tigers
+sale sharks
+stade français paris
+northampton saints
+modern talking
+alta infidelidad
+la pelu del señor pan
+love shopping tv
+rmc sport live
+télématin
+chowder
+five little hungry mice
+deck the halls
+ten in the bed
+pat a cake
+star light star bright
+old king cole
+clap your hands
+itsy bitsy spider
+canal sport
+tipsport extraliga
+ziggo sport goals
+domenica in
+rainews
+asobal
+
+# --- 2026-12-20b pack
+san francisco 49ers
+los angeles rams
+rcd espanyol
+celta vigo
+rio ave
+sl benfica
+real betis
+us lecce
+vfb stuttgart
+psv
+pec zwolle
+cardiff
+bath rugby
+perth glory
+western sydney wanderers
+al qadisiyah
+al ahli
+olympiacos
+moto city golf club
+beavis & butt-head
+beavis and butt-head
+mike judge's beavis & butt-head
+modern talking
+scooter
+witherfall
+kung fu panda
+sherlock holmes
+one piece
+dragon ball
+teenage mutant ninja turtles
+warehouse 13
+the librarians
+house hunters international
+property brothers
+love it or list it
+diners, drive-ins, and dives
+bizarre foods
+fixer to fabulous
+home town takeover
+caribbean life
+off the grid
+steel buddies
+heisman trophy
+stihl timbersports
+wtgl
+dp world tour
+bare knuckle fc
+the hundred
+espnw
+30 for 30
+eleven gol live
+mega casino live experience
+
+# --- 2026-12-30 pack
+the lead with jake tapper
+espn compact
+woozle goozle
+ekstrapaka
+programação sportv
+neler oluyor hayatta
+gallagher premiership
+next gen atp finals

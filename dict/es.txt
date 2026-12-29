@@ -1,0 +1,274 @@
+# es.txt - Spanish (starter set)
+fútbol = футбол
+futbol = футбол
+baloncesto = баскетбол
+balonmano = гандбол
+voleibol = волейбол
+ciclismo = велоспорт
+automovilismo = автоспорт
+motociclismo = мотоспорт
+fórmula 1 = формула 1
+formula 1 = формула 1
+!deportes = спорт
+!deporte = спорт
+partido = матч
+resumen = обзор
+!noticias = новости
+!informativos = новости
+!el tiempo = погода
+!película = фильм
+!pelicula = фильм
+!temporada = сезон
+!episodio = серия
+!capítulo = серия
+!documental = документальный фильм
+!dibujos animados = мультфильмы
+en directo = прямой эфир
+directo = прямой эфир
+fútbol femenino = женский футбол
+futbol femenino = женский футбол
+baloncesto femenino = женский баскетбол
+femenino = женский
+masculino = мужской
+
+alemania = Германия
+españa = Испания
+francia = Франция
+cuartos de final = четвертьфинал
+semifinal = полуфинал
+gran premio = Гран-при
+gran premio de la ciudad de méxico = Гран-при Мехико
+próximo partido = следующий матч
+resúmenes = обзоры
+euroliga = Евролига
+previa = превью
+programa pagado = Реклама
+
+carrera = гонка
+copa = кубок
+deportes = спорт
+noticias = новости
+temporada = сезон
+femenina = женский
+en vivo = прямой эфир
+programa = программа
+información = информация
+
+mundo = мир
+copa del mundo = Кубок мира
+copa de china = Кубок Китая
+escalada = скалолазание
+mundial de motociclismo = Чемпионат мира по мотоспорту
+investigación criminal = уголовное расследование
+grizzy y los lemmings = Гризли и лемминги
+el asombroso mundo de gumball = Удивительный мир Гамбола
+phineas y ferb = Финес и Ферб
+el show de tom y jerry = Шоу Тома и Джерри
+
+nueva orleans = Новый Орлеан
+la hora cultural = Час культуры
+telediario = Новости
+telediario internacional = Международные новости
+canciones y rimas = Песни и стишки
+bob esponja = Губка Боб
+tortugas ninja = Черепашки-ниндзя
+mundial de resistencia = чемпионат мира на выносливость
+historias inspiradoras = Вдохновляющие истории
+la casa de mickey mouse = Дом Микки Мауса
+
+historias de las tortugas ninja. = Истории Черепашек-ниндзя
+liga mx en 60 = Лига MX за 60 минут
+
+mujeres = женщины
+hombres = мужчины
+
+reportajes = Репортажи
+en nueva york = в Нью-Йорке
+en tokio = в Токио
+europa = Европа
+
+familia = семья
+aventuras = приключения
+equipo de investigación = Команда расследования
+caso cerrado = Дело закрыто
+vergüenza ajena = Чужой стыд
+santa misa = Святая месса
+santa = Санта
+fin de semana = выходные
+horas = часов
+cine = кино
+semana = неделя
+noche = ночь
+asesinato = убийство
+crimen = преступление
+fantasmas = призраки
+torneo = турнир
+torneo de parís = Турнир в Париже
+el mejor verano de mi vida = Лучшее лето моей жизни
+secretos de familia = Семейные секреты
+entre tierras = Между землями
+
+princesa = принцесса
+magia = магия
+viajar = путешествие
+campeones = чемпионы
+campeón de campeones = Чемпион чемпионов
+sin transmisión = Нет трансляции
+
+# --- run9 surgical supplement (finalizes the 2026-11-12 iteration)
+copa del mundo de esquí alpino = Кубок мира по горным лыжам
+esquí alpino = горные лыжи
+sölden = Зёльден
+crans montana = Кран-Монтана
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+una casa de locos = Мой шумный дом
+noche y día = Ночь и день
+la última parada = Последняя остановка
+y otras historias = и другие истории
+palabra de vida = Слово жизни
+telediario matinal = Утренний выпуск новостей
+tarde informativa = Дневной выпуск новостей
+mentes criminales = Мыслить как преступник
+guillermo tell = Вильгельм Телль
+yo contra el mundo = Я против мира
+la voz del mal = Голос зла
+bienvenidos a la isla = Добро пожаловать на остров
+en tierra lejana = В далёкой земле
+torneos profesionales = Профессиональные турниры
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+el tercer tiempo = Третий тайм
+juega y aprende = Играем и учимся
+brigada de élite = Элитный отряд
+la torre oscura = Темная башня
+red de mentiras = Сеть лжи
+la pequeña pandilla = Маленькая банда
+asesinato en el norte = Убийство на севере
+!los pies me están matando = Ноги убивают меня
+la aventura continúa = Приключение продолжается
+hamster e gretel = Хомяк и Гретель
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+malas lenguas = Злые языки
+el valle de la venganza = Долина мести
+asesinos de américa = Убийцы Америки
+llanura salvaje = Дикая равнина
+espacio protegido = Защищённое пространство
+informativo territorial = Территориальные новости
+central de cómicos = Центр комиков
+primera división de fútbol sala = Первый дивизион мини-футбола
+rastro de caracol = След улитки
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+sin plan = Без плана
+los misterios de murdoch = Тайны Мёрдока
+contacto deportivo = Спортивный контакт
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+el show de la f1 = Шоу Формулы-1
+el show de la uefa champions league = Шоу Лиги чемпионов УЕФА
+manos a la obra = За работу
+
+# --- run20 supplement (deploy run 17, 2026-11-15)
+el perro andaluz = Андалузский пёс
+
+# --- 2026-11-16
+resúmenes laliga smartbank = Обзоры Сегунды
+laliga smartbank = Сегунда
+
+# --- 2026-11-25
+liga saudí = чемпионат Саудовской Аравии
+
+# --- 2026-12-06 batch
+copa del mundo de esquí de fondo = Кубок мира по лыжным гонкам
+copa del mundo de biatlón = Кубок мира по биатлону
+copa del mundo de saltos de esquí = Кубок мира по прыжкам с трамплина
+esprín = спринт
+estilo libre = свободный стиль
+estilo clásico = классический стиль
+trampolín largo = большой трамплин
+trampolín normal = нормальный трамплин
+descenso = скоростной спуск
+eslalon gigante = гигантский слалом
+día = день
+
+# --- 2026-12-06 pack2
+bienvenido a la selva = добро пожаловать в джунгли
+
+# --- 2026-12-07 pack
+informe semanal = Еженедельный репортаж
+
+# --- 2026-12-20 pack
+episodio = серия
+navidad = Рождество
+navidades = Рождество
+navideño = рождественский
+la ruleta de la suerte = Колесо удачи
+!mensaje de navidad de s.m. el rey = Рождественское обращение Его Величества Короля
+viaje de novios = Свадебное путешествие
+programación especial = Специальная программа
+!noticiero = Новости
+informativos locales = Местные новости
+informativos telecinco fin de semana = Новости Telecinco: выходные
+teletienda = Телемагазин
+dobles = сдвоенные эпизоды
+los gemelos reforman dos veces = Близнецы делают ремонт дважды
+edición celebrity = звёздный выпуск
+la cara oculta de la fama = Скрытая сторона славы
+una futura estrella asesinada = убитая будущая звезда
+harry potter y la piedra filosofal = Гарри Поттер и философский камень
+harry potter y el misterio del príncipe = Гарри Поттер и Принц-полукровка
+harry potter y las reliquias de la muerte = Гарри Поттер и Дары смерти
+harry potter y la orden del fénix = Гарри Поттер и Орден Феникса
+sonic, la película = Соник в кино
+el último emperador = Последний император
+mad max: furia en la carretera = Безумный Макс: Дорога ярости
+el nombre de la rosa = Имя розы
+el caballero oscuro: la leyenda renace = Тёмный рыцарь: Возрождение легенды
+el grinch = Гринч
+transformers: el despertar de las bestias = Трансформеры: Восстание зверей
+transformers: el lado oscuro de la luna = Трансформеры: Тёмная сторона Луны
+parque jurásico = Парк Юрского периода
+slumdog millionaire: ¿quién quiere ser millonario? = Миллионер из трущоб
+ghost dog: el camino del samurai = Пёс-призрак: Путь самурая
+la patrulla canina = Щенячий патруль
+cocina abierta de joseba arguiñano = Открытая кухня Хосеба Аргиньяно
+cierra tus ojos = Закрой глаза
+la chica del tren = Девушка в поезде
+mira lo que encontré = Смотри, что я нашёл
+la bici de mike = Велосипед Майка
+el aula de teeny y tiny = Класс Тини и Тайни
+!pierre el pintor = Пьер-художник
+abierto de escocia de snooker = Открытый чемпионат Шотландии по снукеру
+shoot out de snooker = Shoot Out по снукеру
+campeonato del reino unido de snooker = Чемпионат Великобритании по снукеру
+mundial de snooker = Чемпионат мира по снукеру
+1ª ronda = 1-й раунд
+4ª ronda = 4-й раунд
+1ª manga = 1-я попытка
+2ª manga = 2-я попытка
+eslalon = слалом
+supergigante = супергигант
+persecución = гонка преследования
+salida en masa = масс-старт
+halfpipe = хафпайп
+copa del mundo de esquí acrobático = Кубок мира по фристайлу
+copa del mundo de esquí de fondo = Кубок мира по лыжным гонкам
+copa del mundo de bobsleigh y skeleton = Кубок мира по бобслею и скелетону
+copa del mundo de combinada nórdica = Кубок мира по лыжному двоеборью
+mundial de ciclismo esports de la uci = Чемпионат мира UCI по виртуальному велоспорту
+previa euroliga de baloncesto = Превью баскетбольной Евролиги
+grand slam de salto ecuestre = Гранд-слэм по конкуру
+
+# --- 2026-12-20b pack
+reforma el vecindario = Реформа района
+los gemelos reforman dos veces = Близнецы делают ремонт дважды
+juega y aprende con bug'n'play al rescate = Играй и учись с Bug'n'Play: спасение
+!periodístico = Журналистский выпуск
+!debate = Дебаты
+
+# --- 2026-12-30 pack
+torneo de los cuatro trampolines = Турне четырёх трамплинов
+clasificación = Квалификация
+semifinales = Полуфиналы

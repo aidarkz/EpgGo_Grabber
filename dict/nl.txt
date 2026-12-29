@@ -1,0 +1,47 @@
+# nl.txt - Dutch (starter set)
+voetbal = футбол
+basketbal = баскетбол
+volleybal = волейбол
+handbal = гандбол
+wielrennen = велоспорт
+wedstrijd = матч
+samenvatting = обзор
+!nieuws = новости
+!weer = погода
+!seizoen = сезон
+!aflevering = серия
+!documentaire = документальный фильм
+!tekenfilm = мультфильм
+
+hoogtepunten = обзор
+voorbeschouwing = превью
+vrouwen = женский
+vandaag = сегодня
+keuken kampioen divisie = Первый дивизион Нидерландов
+tv gids = телепрограмма
+
+halve finale = полуфинал
+dag = день
+
+race = гонка
+aflevering = серия
+
+dit was het weekend = Вот и прошли выходные
+
+geen uitzending = Нет трансляции
+programma = программа
+mannen = мужчины
+
+# --- 2026-11-25
+wereldbeker = Кубок мира
+alpineskiën = горные лыжи
+biatlon = биатлон
+
+# --- 2026-12-06 pack2
+afdaling = скоростной спуск
+
+# --- 2026-12-20 pack
+jaaroverzicht = итоги года
+tweede ronde = второй раунд
+trofee veldrijden = Трофей по велокроссу
+veldrijden = велокросс

@@ -1,0 +1,266 @@
+# rules.txt - regex rules, applied in order BEFORE the dictionaries.
+# Format:  regex => replacement      ($1, $2 ... are the captured groups)
+# Case-insensitive by default. Put the more specific rules first.
+# --- 2026-12-06 pack2
+\bsp v beaver creeku\b => Кубок мира в Бивер-Крике
+\bsp v trondheimu\b => Кубок мира в Тронхейме
+\bsp v hochfilzenu\b => Кубок мира в Хохфильцене
+\bsp v le grand bornandu\b => Кубок мира в Ле-Гран-Борнане
+# Test a rule quickly:  ./epg_translate_bin -t "Football EPL Game 38"
+# --- additions after the 2026-11-10 third iteration (run 2: 85,761 translated)
+# (specific multi-word fixes that must run BEFORE the generic week / "v vs" rules below)
+\bzivot v karpatoch\b => Жизнь в Карпатах
+\bla premier league sur canal\+ => Премьер-лига на Canal+
+\bfinale de la wta\b => Финал WTA
+\baflevering\s+(\d+)\b => $1 серия
+
+\bbridal fashion week\b => Неделя свадебной моды
+\bfashion week\b => Неделя моды
+\bgame\s?week\s+(\d+)\b => $1 тур
+\bmatch\s?week\s+(\d+)\b => $1 тур
+\bmatch\s?day\s+(\d+)\b => $1 тур
+\bMW\s?(\d+)\b => $1 тур
+\bMD\s?(\d{1,2})\b => $1 тур
+\bweek\s+(\d{1,2})\b => Неделя $1
+# "round N" is not translated by default: football "тур", tennis "круг", boxing "раунд".
+# Uncomment the one that fits your sources:
+# \bround\s+(\d+)\b => $1 тур
+\bgame\s+(\d+)\b => $1 игра
+# German / Spanish / French / Italian / Polish / Turkish / Portuguese / Dutch
+(\d+)\.\s*spieltag\b => $1 тур
+\bspieltag\s+(\d+)\b => $1 тур
+\bjornada\s+(\d+)\b => $1 тур
+\brodada\s+(\d+)\b => $1 тур
+\bjourn[ée]e\s+(\d+)\b => $1 тур
+\b(\d+)(?:e|[èe]me)\s+journ[ée]e\b => $1 тур
+\bgiornata\s+(\d+)\b => $1 тур
+\b(\d+)[ªa°]?\s+giornata\b => $1 тур
+\bkolejka\s+(\d+)\b => $1 тур
+\b(\d+)\.\s*kolejka\b => $1 тур
+\b(\d+)\.\s*hafta\b => $1 тур
+\bspeelronde\s+(\d+)\b => $1 тур
+# Serbian / Croatian / Bosnian
+\bkolo\s+(\d+)\b => $1 тур
+(\d+)\.\s*kolo\b => $1 тур
+\brunda\s+(\d+)\b => $1 раунд
+
+\bS(\d{1,2})\s?E(\d{1,3})\b => $1 сезон $2 серия
+\bSe\.?\s?(\d{1,2})\b => $1 сезон
+\bseason\s+(\d+)\b => $1 сезон
+\bepisode\s+(\d+)\b => $1 серия
+\bseries\s+(\d{1,2})\b => $1 сезон
+\bep\.?\s?(\d+)\b => $1 серия
+\bS(\d{1,2})\b => $1 сезон
+(\d+)\.\s*bölüm\b => $1 серия
+\bfolge\s+(\d+)\b => $1 серия
+\bstaffel\s+(\d+)\b => $1 сезон
+\bstaffel:\s*(\d+)\b => $1 сезон
+\bfolge:\s*(\d+)\b => $1 серия
+\bodcinek\s+(\d+)\b => $1 серия
+\bepisodio\s+(\d+)\b => $1 серия
+
+\s+v(?:s\.?)?\s+((?-i:[\p{Lu}0-9'’«“„(\[\x{E000}-\x{F8FF}])) => " — $1"
+
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:january\b|jan\b\.?) => $1 января
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:february\b|feb\b\.?) => $1 февраля
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:march\b|mar\b\.?) => $1 марта
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:april\b|apr\b\.?) => $1 апреля
+\b(\d{1,2})(?:st|nd|rd|th)?\s+may\b => $1 мая
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:june\b|jun\b\.?) => $1 июня
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:july\b|jul\b\.?) => $1 июля
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:august\b|aug\b\.?) => $1 августа
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:september\b|sept?\b\.?) => $1 сентября
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:october\b|oct\b\.?) => $1 октября
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:november\b|nov\b\.?) => $1 ноября
+\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:december\b|dec\b\.?) => $1 декабря
+
+\b(?:monday|mon)\.?(\s+\d) => пн$1
+\b(?:tuesday|tues|tue)\.?(\s+\d) => вт$1
+\b(?:wednesday|wed)\.?(\s+\d) => ср$1
+\b(?:thursday|thurs|thur|thu)\.?(\s+\d) => чт$1
+\b(?:friday|fri)\.?(\s+\d) => пт$1
+\b(?:saturday|sat)\.?(\s+\d) => сб$1
+\b(?:sunday|sun)\.?(\s+\d) => вс$1
+
+\(live\) => (Прямой эфир)
+^live\s*[:\-]\s* => "Прямой эфир: "
+
+^highlights\s*[:\-–—]\s* => "Обзор: "
+
+\bon (\d{4}-\d{2}-\d{2})\b => $1
+# 12-hour clock first ("at 07:00PM EST" -> "в 19:00 EST"), then the plain form
+\bat 12:(\d{2})\s*am\b => в 00:$1
+\bat (\d{1,2}):(\d{2})\s*am\b => в $1:$2
+\bat 12:(\d{2})\s*pm\b => в 12:$1
+\bat 01:(\d{2})\s*pm\b => в 13:$1
+\bat 02:(\d{2})\s*pm\b => в 14:$1
+\bat 03:(\d{2})\s*pm\b => в 15:$1
+\bat 04:(\d{2})\s*pm\b => в 16:$1
+\bat 05:(\d{2})\s*pm\b => в 17:$1
+\bat 06:(\d{2})\s*pm\b => в 18:$1
+\bat 07:(\d{2})\s*pm\b => в 19:$1
+\bat 08:(\d{2})\s*pm\b => в 20:$1
+\bat 09:(\d{2})\s*pm\b => в 21:$1
+\bat 10:(\d{2})\s*pm\b => в 22:$1
+\bat 11:(\d{2})\s*pm\b => в 23:$1
+\bat (\d{1,2}:\d{2}) => в $1
+
+\bno (?:event|events) today\b => Сегодня событий нет
+\bno (?:game|games) today\b => Сегодня игр нет
+\bno (?:match|matches) today\b => Сегодня матчей нет
+
+\bnhl ice hockey\b => Хоккей NHL
+\bnhl hockey\b => Хоккей NHL
+\bnba g league basketball\b => Баскетбол NBA G League
+\bnba basketball\b => Баскетбол NBA
+\bnfl football\b => Американский футбол NFL
+
+\b(\d{1,2})(?:st|nd|rd|th)\b => $1-й
+
+\bE0*(\d{1,3})\b => $1 серия
+
+(\d+)\.\s*runde\b => $1 тур
+(\d+)\.\s*tag\b => День $1
+\b1\.\s*bundesliga\b => Первая Бундеслига
+\b2\.\s*bundesliga\b => Вторая Бундеслига
+\b3\.\s*bundesliga\b => Третья Бундеслига
+
+\b(\d+)\.\s*lig\b => $1-я лига
+
+\bsezonul\s+(\d+)\b => $1 сезон
+\bepisodul\s+(\d+)\b => $1 серия
+
+\b(\d{1,2})\s+(?:gennaio|enero|januar|janvier|januari|stycznia)\b\.? => $1 января
+\b(\d{1,2})\s+(?:febbraio|febrero|février|februar|februari|fevereiro|lutego)\b\.? => $1 февраля
+\b(\d{1,2})\s+(?:marzo|märz|mars|março|marca|martie)\b\.? => $1 марта
+\b(\d{1,2})\s+(?:aprile|abril|avril|aprile|aprili|kwietnia)\b\.? => $1 апреля
+\b(\d{1,2})\s+(?:maggio|mayo|maio|mai|maja|května)\b\.? => $1 мая
+\b(\d{1,2})\s+(?:giugno|junio|juuni|juin|juni|junho|czerwca|června)\b\.? => $1 июня
+\b(\d{1,2})\s+(?:luglio|julio|juillet|juli|julho|lipca|července)\b\.? => $1 июля
+\b(\d{1,2})\s+(?:agosto|août|augusta|sierpnia|srpna)\b\.? => $1 августа
+\b(\d{1,2})\s+(?:settembre|septiembre|septembre|setembro|września|září)\b\.? => $1 сентября
+\b(\d{1,2})\s+(?:ottobre|octubre|octobre|outubro|października|října)\b\.? => $1 октября
+\b(\d{1,2})\s+(?:novembre|noviembre|novembro|listopada|listopadu)\b\.? => $1 ноября
+\b(\d{1,2})\s+(?:dicembre|diciembre|dezembro|grudnia|prosince)\b\.? => $1 декабря
+
+\bfa (?:cup|kup)\b => Кубок Англии
+# "GP van Qatar: Race" (Dutch feeds)
+\bgp van\b => Гран-при
+# "Rolex Grand Final – Dan 4" (Romanian day counter)
+\bgrand final\b => Гранд-финал
+\bdan\s+(\d+)\b => День $1
+# weather widgets: "3sat-Wetter" is masked as one brand (hyphen + digit part)
+\b3sat-wetter\b => Погода 3sat
+# "Vivez en direct les évènements de CANAL+"
+\bvivez en direct les évènements de\b => Смотрите в прямом эфире события
+# Spanish results shorthand: "Cto. del Mundo de Motociclismo Femenino"
+\bcto\.?\s+del\s+mundo\s+de\s+motociclismo\b => Чемпионат мира по мотоспорту
+\bcto\.?\s+del\s+mundo\b => Чемпионат мира
+
+\bgrizzy\s+(?:und\s+)?die\s+lemming\w*\b => Гризли и лемминги
+\bel asombroso mundo de gumball\b => Удивительный мир Гамбола
+\bel maravilloso(?:mente extra[ñn]o)? mundo de gumball\b => Удивительный мир Гамбола
+\bdie wunderbar schr[aä]ge welt von gumball\b => Удивительный мир Гамбола
+\bgp mexiko\b => Гран-при Мексики
+\bthe emirates fa cup\b => Кубок Англии
+\bthe best of britain\b => Лучшее из Британии
+\bthe best of monaco\b => Лучшее из Монако
+\bthe best of barcelona\b => Лучшее из Барселоны
+\bthe best of\b => Лучшее из
+
+\[official music video\] => "[Официальный музыкальный клип]"
+\[official hd video\] => "[Официальный HD клип]"
+\[official video\] => "[Официальный клип]"
+\[official audio\] => "[Официальное аудио]"
+\bmr\.\s*bean\b => Мистер Бин
+
+\bin 30\b => за 30 минут
+
+\bstaffel\b:?\s*(\d+) => Сезон $1
+\bfolge\b:?\s*(\d+) => Серия $1
+
+\b(\d+|[ivxlc]+)\.?\s+stop\b => $1 этап
+\[official hd music video\] => "[Официальный HD музыкальный клип]"
+\bcsi: miami\b => CSI: Майами
+\bcsi: kryminalne zagadki nowego jorku\b => CSI: Нью-Йорк
+\bhamster & gretel\b => Хомяк и Гретель
+\bcharlie & the shapes\b => Чарли и фигуры
+\blas aventuras de ladybug\b => Приключения Леди Баг
+\buimitoarea lume a lui gumball\b => Удивительный мир Гамбола
+\buimitoarea lume a lui gumball single story\b => Удивительный мир Гамбола Single Story
+\bthe real housewives of new york city\b => Настоящие домохозяйки: Нью-Йорк
+\bthe real housewives of salt lake city\b => Настоящие домохозяйки: Солт-Лейк-Сити
+\bthe real housewives of\b => Настоящие домохозяйки:
+
+\blaw & order\b => Закон и порядок
+
+\bel maravillosamente extraño mundo de gumball\b => Удивительный мир Гамбола
+\bel maravilloso mundo de gumball\b => Удивительный мир Гамбола
+
+\bthe amazing world of gumball\b => Удивительный мир Гамбола
+\bthe amazing world of gumball single story\b => Удивительный мир Гамбола Single Story
+\bspidey and his amazing friends\b => Спайдермен и его изумительные друзья
+\bfecha\s+(\d+)\b => $1 тур
+
+c'est ça,?\s+la vie\b => Такова жизнь
+
+# --- run10 rules (deploy run 9, 2026-11-12)
+\bnext game:\s*(.+?)\s+at\s+(.+?)\s+at\s+(\d{1,2}/\d{1,2}/\d{4})\b => Следующая игра: $1 — $2, $3
+\bpossible overtime\b => возможный овертайм
+
+# --- run10 rules (deploy run 9, 2026-11-12)
+#club> \bst\.?\s+louis\s+blues\b => Сент-Луис Блюз
+
+# --- run11 rules (deploy run 10, 2026-11-12)
+\buse the subtitles\b => используйте субтитры
+
+# --- run12 rules (deploy run 11, 2026-11-13)
+\bteen mom: the next chapter\b => Юная мама: Новый сезон
+\bbranky, body, vteřiny\b => Голы, очки, секунды
+
+# --- run12 rules (deploy run 11, 2026-11-13)
+
+# --- run12 rules (deploy run 11, 2026-11-13)
+\bfrom l\.a\. to hollywood in\b => Из Л.А. в Голливуд
+\bfrom l\.a\. to hollywood\b => Из Л.А. в Голливуд
+
+# --- run13 rules (deploy run 12, 2026-11-14)
+\bparte\s+(\d+)\b => Часть $1
+
+# --- run13 rules (deploy run 12, 2026-11-14)
+\bdas arch\. museum heraklions\b => Археологический музей Ираклиона
+
+# --- run14 rules (deploy run 13, 2026-11-15)
+&quot; => "
+&amp; => &
+\brizzoli & isles\b => Риццоли и Айлз
+
+# --- run15 rules (deploy run 14, 2026-11-15)
+\bschmuck & lifestyle\b => Украшения и стиль
+
+# --- run15 rules (deploy run 14, 2026-11-15)
+\b're my heart, 're my soul => Ты — моё сердце, ты — моя душа
+
+# --- run15 rules (deploy run 14, 2026-11-15)
+\byou're my heart, you're my soul => Ты — моё сердце, ты — моя душа
+
+# --- run17 rules (deploy run 15 fix, 2026-11-15)
+
+# --- batch 1 (2026-11-14): "Day Four" style round names (digits are handled elsewhere)
+\bday one\b => День 1
+\bday two\b => День 2
+\bday three\b => День 3
+\bday four\b => День 4
+
+# --- Diema Sport (bg): "NBA Екшън5 епизод" has no space before the number
+екшън\s?(\d+)\s+епизод => Экшн, $1 серия
+
+# --- Bulgarian feeds glue words and numbers: "лига10 епизод", "нациите\"директно"
+([а-яё])(\d+)\s+(епизод|кръг) => $1 $2 $3
+"директно => " директно
+
+# Bulgarian "Торино" is the city only after ATP Finals (the club plays in Серия А)
+atp finals:\s*торино => ATP Finals: Турин
+
+# Polish F1: "1. sesja treningowa" = Free Practice 1
+(\d)\.\s*sesja treningowa => Свободная практика $1

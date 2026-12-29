@@ -1,0 +1,21 @@
+# Czech (cs) — created by run10 supplement (deploy run 9, 2026-11-12)
+# "Házená: Česko – Izrael" and similar national-team titles.
+házená = Гандбол
+česko = Чехия
+izrael = Израиль
+slovensko = Словакия
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+atletika = Лёгкая атлетика
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+souhrn = обзор
+
+# --- run15 supplement (deploy run 14, 2026-11-15)
+den = день
+dvouhra = одиночный разряд
+
+# --- 2026-12-06 pack2
+biatlon = биатлон
+běžecké lyžování = лыжные гонки
+severská kombinace = лыжное двоеборье

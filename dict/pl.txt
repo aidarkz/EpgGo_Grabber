@@ -1,0 +1,332 @@
+# pl.txt - Polish (starter set)
+piłka nożna = футбол
+koszykówka = баскетбол
+siatkówka = волейбол
+piłka ręczna = гандбол
+żużel = спидвей
+kolarstwo = велоспорт
+mecz = матч
+skrót meczu = обзор матча
+skrót = обзор
+!wiadomości = новости
+!informacje = новости
+!pogoda = погода
+!serial = сериал
+!sezon = сезон
+!odcinek = серия
+!dokument = документальный фильм
+!film dokumentalny = документальный фильм
+na żywo = прямой эфир
+z archiwum = из архива
+turniej = турнир
+mecz fazy grupowej = матч группового этапа
+faza grupowa = групповой этап
+półfinał = полуфинал
+ćwierćfinał = четвертьфинал
+finał = финал
+liga angielska = английская лига
+liga hiszpańska = испанская лига
+liga włoska = итальянская лига
+liga niemiecka = немецкая лига
+liga francuska = французская лига
+liga portugalska = португальская лига
+liga holenderska = нидерландская лига
+liga europy uefa = Лига Европы УЕФА
+liga mistrzów uefa = Лига чемпионов УЕФА
+liga konferencji uefa = Лига конференций УЕФА
+wstęp do meczu = предматчевая программа
+mecz finałowy = финальный матч
+gry pojedynczej = одиночный разряд
+gry podwójnej = парный разряд
+
+mężczyzn = мужчин
+kobiet = женщин
+ligi mistrzów = Лиги чемпионов
+ligi mistrzów uefa = Лиги чемпионов УЕФА
+turniej wta finals = Итоговый турнир WTA
+mistrzostwa = чемпионат
+mistrzostwa europy = чемпионат Европы
+mistrzostw europy = чемпионата Европы
+eliminacje = отборочный турнир
+kwalifikacje = квалификация
+wydarzenia = Новости
+program informacyjny = Информационная программа
+przerwa w programie = Перерыв в программе
+w Paryżu = в Париже
+w Sztokholmie = в Стокгольме
+w Indian Wells = в Индиан-Уэллсе
+mecz finałowy gry pojedynczej = финальный матч одиночного разряда
+mecz półfinałowy gry pojedynczej = полуфинальный матч одиночного разряда
+mecz ćwierćfinałowy gry pojedynczej = четвертьфинальный матч одиночного разряда
+
+hokej = хоккей
+boks = бокс
+liga narodów = Лига наций
+włochy = Италия
+francja = Франция
+czechy = Чехия
+hiszpania = Испания
+turcja = Турция
+belgia = Бельгия
+rumunia = Румыния
+niemcy = Германия
+anglia = Англия
+szkocja = Шотландия
+holandia = Нидерланды
+polska = Польша
+ekstraklasa = Экстракласа
+wyścig = гонка
+wyścig 24 godzinny = 24-часовая гонка
+wyścig 6 godzinny = 6-часовая гонка
+wyścig 8 godzinny = 8-часовая гонка
+pytanie dnia = Вопрос дня
+króliczek bing = Кролик Бинг
+sporty walki = Боевые искусства
+liga mistrzów = Лига чемпионов
+finału = финала
+mistrzów = чемпионов
+
+ligi = лиги
+ligi niemieckiej = немецкой лиги
+przegląd = обзор
+podsumowanie = обзор
+mecze = матчи
+dzień = день
+sezon = сезон
+kobiety = женщины
+
+półfinałowy = полуфинальный
+ćwierćfinałowy = четвертьфинальный
+półfinały = полуфиналы
+mecz półfinałowy = полуфинальный матч
+mecz ćwierćfinałowy = четвертьфинальный матч
+archiwum = архив
+legendy = легенды
+świat = мир
+świata = мира
+świat według bundych = Мир по Банди
+świat według kiepskich = Мир по Кепских
+podróż do świata = Путешествие в мир
+hity = хиты
+hity zawsze na czasie = Хиты всегда актуальны
+mistrzostwo = чемпионат
+walka = бой
+
+przyjaciele = друзья
+informacyjny = информационный
+
+łyżwiarstwo figurowe = фигурное катание
+łyżwiarstwo szybkie = конькобежный спорт
+puchar świata = Кубок мира
+pucharu świata = Кубка мира
+zawody = соревнования
+hity na czasie = Хиты в тренде
+panorama dnia = Панорама дня
+dnia = дня
+24-godzinny = 24-часовая
+6-godzinny = 6-часовая
+8-godzinny = 8-часовая
+w le mans = в Ле-Мане
+spa-francorchamps = Спа-Франкоршам
+formuła 1 = Формула 1
+formuła = формула
+w spa-francorchamps = в Спа-Франкоршаме
+
+gole = голы
+bundesligi = Бундеслиги
+najszybsze = самые быстрые
+najniebezpieczniejsze = самые опасные
+drogi = дороги
+życie = Жизнь
+poranek = Утро
+magazyn = Обзор
+narodów = наций
+waga ciężka = тяжёлый вес
+waga kogucia = легчайший вес
+waga półciężka = полутяжёлый вес
+magazyn ligi narodów = Обзор Лиги наций
+w rytmie wolności = В ритме свободы
+w rytmie hitów = В ритме хитов
+hardkorowy lombard = Жёсткий ломбард
+rodzina zastępcza = Приёмная семья
+ojciec i syn = Отец и сын
+miffy i jej przyjaciele = Миффи и её друзья
+jej wysokość premier league = Её Величество Премьер-лига
+kryminalne zagadki nowego jorku = Место преступления: Нью-Йорк
+serwis info poranek = Утренние новости
+serwis info = Новости
+seria = серия
+
+wszyscy = все
+kochają = любят
+raymonda = Раймонда
+więzienie = тюрьма
+zdrady = Измены
+ranczo = Ранчо
+niemożliwe = невозможно
+pogody = погоды
+zabójcza pogoda = Убийственная погода
+najlepsi = лучшие
+bramkarze = вратари
+lat = лет
+gramy = играем
+gwiazdy = звёзды
+lombardu = ломбарда
+detektywi = Детективы
+sekrety = секреты
+sukcesu = успеха
+mistrz tatuażu = Мастер тату
+mistrz = мастер
+tatuażu = тату
+szczenięce lata = Щенячьи годы
+historii = историй
+historia = история
+zakończenie = завершение
+programu = программы
+współczesna rodzina = Современная семья
+igrzyska śmierci = Голодные игры
+igrzyska olimpijskie = Олимпийские игры
+niezwykłe = необычные
+wyspy = острова
+tropikalne = тропические
+serwis informacyjny = Информационная сводка
+prognoza pogody = Прогноз погоды
+prognoza = прогноз
+narciarstwo alpejskie = Горные лыжи
+narciarstwo = лыжный спорт
+przejazd = заезд
+slalomu = слалома
+giganta = гиганта
+moi = мои
+nowy = новый
+
+młodzieży = молодёжи
+nie żyją = мертвы
+odkupienie = Искупление
+koniec roku szkolnego = конец учебного года
+w = в
+superpuchar = Суперкубок
+
+jak to jest zrobione = Как это устроено
+tajna historia xx wieku = Тайная история XX века
+kuchenne rewolucje = Кухонные революции
+ukryta prawda = Скрытая правда
+poszukiwacze historii = Искатели истории
+lista przebojów = хит-парад
+skarby = сокровища
+monachium = Мюнхен
+warszawa = Варшава
+legia warszawa = Легия
+lech poznań = Лех Познань
+zagłębie lubin = Заглембе Любин
+jagiellonia białystok = Ягеллония
+bayern monachium = Бавария Мюнхен
+fani czterech kółek = Фанаты четырёх колёс
+
+# --- run10 supplement (deploy run 9, 2026-11-12)
+huragany widziane z góry = Ураганы с высоты
+z klimatem i z pasją = Со вкусом и со страстью
+na sygnale = По сигналу
+pingwiny z madagaskaru = Пингвины из Мадагаскара
+policjantki i policjanci = Полицейские
+
+# --- run11 supplement (deploy run 10, 2026-11-12)
+skarby przeszłości i ich tajemnice = Сокровища прошлого и их тайны
+planeta zmian = Планета перемен
+na ratunek rzekom = Спасение рек
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+ii wojna światowa = Вторая мировая война
+jednostki specjalne = Спецподразделения
+gwiazdorska kuchnia ani = Звёздная кухня Ани
+hardcorowy lombard = Хардкорный ломбард
+telezakupy = Телемагазин
+superludzie = СуперЛюди
+kadeci z badanamu = Кадеты из Баданаму
+
+# --- run12 supplement (deploy run 11, 2026-11-13)
+wielki czerwony pies = Большой красный пёс
+
+# --- run13 supplement (deploy run 12, 2026-11-14)
+robosamochód poli = Робокар Поли
+jesteśmy dla dzieci = Мы для детей
+magazyn skrótów = Обзор матчей
+
+# --- run14 supplement (deploy run 13, 2026-11-15)
+zjazd mężczyzn = скоростной спуск, мужчины
+mistrzostwa polski na dystansach = Чемпионат Польши на дистанциях
+
+# --- 2026-11-18
+sesja kwalifikacyjna = квалификация
+
+# --- 2026-11-25
+puchar davisa = Кубок Дэвиса
+w lillehammer = в Лиллехаммере
+
+# --- 2026-12-06 batch
+w wiśle = в Висле
+
+# --- 2026-12-06 pack2
+skoki narciarskie = прыжки с трамплина
+supergigant = супергигант
+jeździectwo = конный спорт
+akwizgran = Аахен
+short track = шорт-трек
+pekinie = Пекине
+boks = бокс
+heerenveen = Херенвен
+hershey = Херши
+reggio calabrii = Реджо-ди-Калабрия
+w ruce = в Руке
+
+# --- 2026-12-07 pack
+polowanie na hitlera = Охота на Гитлера
+ex na plaży = Бывшие на пляже
+barcelonie = Барселоне
+
+# --- 2026-12-20 pack
+tsunami w święta = Цунами в праздники
+święta od kuchni = Праздники на кухне
+klubowe mistrzostwa świata = клубный чемпионат мира
+dzień na świecie = День в мире
+raport specjalny = Специальный репортаж
+kabaretowy szał = Кабаретный угар
+dziennik regionów = Дневник регионов
+wieczór gier = Игровой вечер
+ekstraklasa po godzinach = Экстракласса после игры
+polska o poranku = Польша утром
+dzień dobry tvn = Доброе утро, TVN
+fakty = Факты
+teleexpress = Телеэкспресс
+pytanie na śniadanie = Вопрос на завтрак
+kryminalna siódemka = Криминальная семёрка
+gliniarze = Полицейские
+łowcy skarbów kto da więcej = Охотники за сокровищами: кто даст больше
+miłość i seks w dubaju = Любовь и секс в Дубае
+szkoła uwodzenia = Школа соблазна
+dzielny lew eryk = Храбрый лев Эрик
+kochanie chyba cię zabiłem = Дорогой, кажется, я тебя убил
+ciemno prawie noc = Темно, почти ночь
+wszystko czego nie zdążyliśmy powiedzieć = Всё, что мы не успели сказать
+tylko nie ty = Только не ты
+drwale i inne opowieści bieszczadu = Лесорубы и другие истории Бещад
+w okowach mrozu = В оковах мороза
+starożytni kosmici = Древние пришельцы
+komisarz alex = Комиссар Алекс
+trudne sprawy = Трудные дела
+dlaczego ja = Почему я
+anthony bourdain miejsca nieznane = Энтони Бурден: неизвестные места
+pomocy jestem w sekretnym związku = Помогите, я в тайных отношениях
+wydarzy się jutro = Произойдёт завтра
+jak działa wszechświat = Как устроена Вселенная
+koszmary gwiazd neutronowych = кошмары нейтронных звёзд
+hell's kitchen piekielna kuchnia = Адская кухня
+w rytmie dnia = В ритме дня
+inter mediolan = Inter Milan
+atletico madryt = Atletico Madrid
+werder brema = Werder Bremen
+
+# --- 2026-12-30 pack
+turniej czterech skoczni = Турне четырёх трамплинов
+podsumowanie sezonu = Итоги сезона
+straż graniczna = Пограничная стража

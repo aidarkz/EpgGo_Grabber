@@ -1,0 +1,27 @@
+# рабочие данные и результаты
+/epg_sources/
+/epg_match/
+/matched.json
+*.xml
+*.xml.gz
+*.bak*
+*.log
+*.zip
+*.tgz
+# отчёты прогона
+/epg_choice.tsv
+/no_epg*.tsv
+/no_epg*.txt
+/translate_changed.tsv
+/translate_unknown.tsv
+/playlist_no_epg.txt
+# бинарники
+/epg_*_bin
+# личные файлы (в репозитории только *.example)
+/playlist.m3u8
+/playlist*.m3u8
+!/playlist.example.m3u8
+/channels.json
+/name_aliases.txt
+/sources.txt
+/.env
