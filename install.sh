@@ -3,6 +3,7 @@
 # Использование:  sudo ./install.sh [--cron] [--nginx] [--out-dir /var/www/html]
 #   --cron      добавить запуск в cron (04:00 и 12:00 по времени сервера)
 #   --nginx     поставить nginx и отдавать итоговые файлы по HTTP
+#   --playlist-url URL  ссылка на мастер-плейлист (сохраняется в playlist_url.txt)
 #   --out-dir   куда писать final_epg.xml.gz и final_epgRU.xml.gz (по умолчанию /var/www/html)
 # Скрипт можно запускать повторно: уже сделанное пропускается.
 set -euo pipefail
@@ -12,12 +13,14 @@ APP_DIR="$(pwd)"
 OUT_DIR="/var/www/html"
 WANT_CRON=0
 WANT_NGINX=0
+PLAYLIST_URL=""
 GO_VERSION="1.22.10"
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --cron)    WANT_CRON=1 ;;
     --nginx)   WANT_NGINX=1 ;;
+    --playlist-url) PLAYLIST_URL="${2:?--playlist-url требует ссылку}"; shift ;;
     --out-dir) OUT_DIR="${2:?--out-dir требует путь}"; shift ;;
     -h|--help) sed -n 2,8p "$0"; exit 0 ;;
     *) echo "неизвестный параметр: $1"; exit 1 ;;
@@ -81,6 +84,7 @@ go test ./... >/dev/null && log "тесты прошли"
 # ---------- 4. конфиги из примеров ----------
 [ -f sources.txt ]       || { cp sources.example.txt sources.txt;           log "создан sources.txt (добавьте свои источники)"; }
 [ -f name_aliases.txt ]  || { cp name_aliases.example.txt name_aliases.txt; log "создан name_aliases.txt"; }
+[ -n "$PLAYLIST_URL" ] && { echo "$PLAYLIST_URL" > playlist_url.txt; chmod 600 playlist_url.txt; log "ссылка на плейлист сохранена в playlist_url.txt"; }
 [ -f playlist.m3u8 ]     || { cp playlist.example.m3u8 playlist.m3u8;       log "создан ТЕСТОВЫЙ playlist.m3u8: замените своим"; }
 
 # ---------- 5. папка результата ----------
@@ -118,6 +122,6 @@ fi
 
 echo
 log "готово. Дальше:"
-echo "  1) положите свой плейлист в $APP_DIR/playlist.m3u8"
+echo "  1) плейлист: впишите ссылку в $APP_DIR/playlist_url.txt или положите файл $APP_DIR/playlist.m3u8"
 echo "  2) впишите свои источники в sources.txt"
 echo "  3) запуск:  ./run_all.sh"

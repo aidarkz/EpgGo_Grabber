@@ -66,6 +66,7 @@ func dedupe(list []string) []string {
 }
 
 func main() {
+	fetchPlaylist()
 	if err := os.MkdirAll(downloadDir, 0o755); err != nil {
 		fmt.Fprintf(os.Stderr, "[!] cannot create %s: %v\n", downloadDir, err)
 		os.Exit(1)
